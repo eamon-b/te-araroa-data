@@ -7,9 +7,13 @@
     "https://supermarketnews.co.nz/news/fresh-choice-convenience-in-lake-hawea (Lake Hāwea FreshChoice)",
     "https://www.boyle.org.nz/tramping-services (Boyle River Outdoor Education Centre: shop, parcels, beds)",
     "https://visithurunui.co.nz/listings/listing/hanmer-springs-foodway (Hanmer Springs Foodway)",
+    "https://www.teararoa.org.nz/sections/ and https://www.herengaanuku.govt.nz/track/ (the trust's section trail notes, checked December 2026)",
+    "https://www.foursquare.co.nz/store-finder , https://store.freshchoice.co.nz/ , https://mangawhai.store.supervalue.co.nz/ (store locators, December 2026)",
+    "https://wanakaapp.nz/NewsStory/w-naka-mediterranean-market-closure-confirmed/6731721d530a95002d31e2d1 (Wānaka Mediterranean Market closure)",
+    "https://teararoanobo.net/southland/ (The Key, Colac Bay; updated September 2026)",
     "Coordinates: OpenStreetMap via Nominatim, ODbL"
   ],
-  "researchedAt": "2026-09-08",
+  "researchedAt": "2026-12-12",
   "points": [
     {
       "name": "Ahipara",
@@ -28,7 +32,7 @@
       "lon": 173.263996,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Pak'nSave, Bells Produce, two bulk-food shops. 14 km inland from Ahipara; hitch or bus.",
+      "notes": "Pak'nSave, Four Square on Commerce St, Bells Produce, two bulk-food shops. 14 km inland from Ahipara; hitch or bus.",
       "osm": "node/549269651"
     },
     {
@@ -38,7 +42,7 @@
       "lon": 173.543988,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Dairy and takeaways on SH1, Mon-Fri 7am-6pm. Phone charging. Snacks only.",
+      "notes": "Dairy and takeaways on SH1, Mon-Fri 7am-5pm, Sat-Sun 8am-3pm; takeaways close 30 min earlier, and hours may be shorter in winter. Phone charging. Snacks only.",
       "osm": "node/7764475956"
     },
     {
@@ -58,7 +62,7 @@
       "lon": 174.092088,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Woolworths in the centre plus a larger Woolworths at Waitangi. Four Square on Williams Rd.",
+      "notes": "Woolworths on the Waitangi side of town (Puketona Rd / Blackbridge Rd); the small central store has closed. Four Square at 41 Williams Rd, 7:30am-8pm daily.",
       "osm": "way/1442884916"
     },
     {
@@ -78,7 +82,7 @@
       "lon": 174.462946,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Whananaki Superette: limited supplies. Holiday park with a hut for TA walkers.",
+      "notes": "Whananaki North Beach Store: limited supplies, takeaway fish and chips, shuts 5pm. Holiday park takes TA walkers on tent sites even when full; dorm cabins.",
       "osm": "node/1767164936"
     },
     {
@@ -98,7 +102,7 @@
       "lon": 174.500775,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Four Square dairy and takeaway, plus cafes. Limited and expensive.",
+      "notes": "Ngunguru Store (Ngunguru Foodmart, formerly a Four Square), 7am-7pm daily, 200 m off trail. Fish and chips and pizza next door, plus cafes. Limited and expensive.",
       "osm": "node/332339535"
     },
     {
@@ -120,7 +124,7 @@
       "lon": 174.455707,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "FreshChoice supermarket and takeaways.",
+      "notes": "FreshChoice supermarket and a Four Square in the town centre on Marsden Point Rd, plus takeaways.",
       "osm": "node/1657057307"
     },
     {
@@ -130,7 +134,7 @@
       "lon": 174.447497,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Four Square, cafes, hotel with budget rooms. Camp Waipu Cove has a dairy.",
+      "notes": "Four Square (7am-8pm daily), cafes, hotel with budget rooms. Camp Waipu Cove has a dairy.",
       "osm": "node/1586573112"
     },
     {
@@ -140,7 +144,7 @@
       "lon": 174.587198,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Four Square at 3 Wood St. Holiday park.",
+      "notes": "Four Square at 3 Wood St, 7am-9pm daily. Holiday park.",
       "osm": "node/1420555131"
     },
     {
@@ -150,7 +154,7 @@
       "lon": 174.575476,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "New World 1 km north of the village, plus a Four Square.",
+      "notes": "New World (83 Molesworth Dr) 1 km north of the village, 7am-9pm daily, plus SuperValue in the village (43 Moir St), 7:30am-8pm daily.",
       "osm": "node/Mangawhai Village"
     },
     {
@@ -172,7 +176,7 @@
       "lon": 174.727471,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Camp store: food, drinks, milk, bread. 9am-5pm summer only.",
+      "notes": "Camp store: food, drinks, milk, bread. 9am-5pm daily, year-round except Christmas Day.",
       "osm": "node/4698326934"
     },
     {
@@ -272,7 +276,7 @@
       "lon": 175.158832,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Woolworths, about 1 km off trail.",
+      "notes": "Woolworths and FreshChoice, about 1 km off trail.",
       "osm": "node/860209476"
     },
     {
@@ -322,7 +326,7 @@
       "lon": 175.165712,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "New World and SuperValue.",
+      "notes": "New World and FreshChoice (formerly SuperValue).",
       "osm": "node/71354624"
     },
     {
@@ -362,7 +366,7 @@
       "lon": 175.394566,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Four Square, well stocked with dehydrated meals and gas. First real shop since Whanganui.",
+      "notes": "Four Square, 7am-7pm daily, well stocked with dehydrated meals and gas. The only real shop between Taumarunui and Whanganui.",
       "osm": "node/290681617"
     },
     {
@@ -372,7 +376,7 @@
       "lon": 175.074228,
       "acceptsBoxes": true,
       "store": "meals",
-      "notes": "Blue Duck Cafe 8am-3pm Thu-Mon. DoC campsite. Blue Duck Station does meals and accommodation.",
+      "notes": "Blue Duck Cafe 8am-3pm Thu-Mon, closed in August. DoC campsite. Blue Duck Station does meals and accommodation. No shop: the canoe operators (Taumarunui Canoe Hire, Ōwhango Adventures) bring walkers' food boxes to Whakahoro.",
       "osm": "node/1684244963"
     },
     {
@@ -392,7 +396,7 @@
       "lon": 175.160834,
       "acceptsBoxes": false,
       "store": "meals",
-      "notes": "Matahiwi Gallery and Cafe: coffee, cold drinks, local knowledge.",
+      "notes": "Matahiwi Gallery Cafe: coffee, cold drinks, local knowledge. Seasonal, October to April, about Wed-Sun 9am-3pm. Cabins and tent sites.",
       "osm": "node/7836636987"
     },
     {
@@ -412,7 +416,7 @@
       "lon": 175.384895,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Four Square at 114 Bridge St, plus takeaways.",
+      "notes": "Four Square at 92-102 Bridge St, 7am-8pm (Sun from 8am), plus takeaways.",
       "osm": "node/281129770"
     },
     {
@@ -422,7 +426,7 @@
       "lon": 175.564441,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "New World, Bin Inn. Friday farmers market. 2-3 km off trail.",
+      "notes": "New World, Woolworths, Bin Inn. Friday farmers market. 2-3 km off trail.",
       "osm": "node/178448275"
     },
     {
@@ -452,7 +456,7 @@
       "lon": 175.286585,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Pak'nSave, New World, Woolworths. About 9 km off trail. Leave at Poads Rd.",
+      "notes": "Pak'nSave, New World, Woolworths. About 9 km off trail. Leave at Poads Rd. Makahika Outdoor Pursuits Centre (865 Gladstone Rd), near the trail, holds bounce boxes free and takes New World Levin online deliveries.",
       "osm": "node/57843878",
       "accessFromKm": 1573.1,
       "accessRoadKm": 9
@@ -474,7 +478,7 @@
       "lon": 174.981287,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Cafes, shops and a small supermarket.",
+      "notes": "Four Square at 16 Seaview Rd, 8am-8pm daily. Cafes and shops.",
       "osm": "node/2190657713"
     },
     {
@@ -548,7 +552,7 @@
       "lon": 172.847786,
       "acceptsBoxes": true,
       "store": "limited",
-      "notes": "General store and 24 hr NPD station; DoC centre sells gas and dehydrated meals. Alpine Lodge holds parcels ($15-30). Expensive.",
+      "notes": "General store and 24 hr NPD station; DoC centre sells gas and dehydrated meals. Alpine Lodge holds parcels ($15, $20 large box), whether or not you stay. Expensive.",
       "osm": "node/254814456"
     },
     {
@@ -580,7 +584,7 @@
       "lon": 171.561379,
       "acceptsBoxes": true,
       "store": "limited",
-      "notes": "Arthur's Pass Cafe and Store: limited, expensive groceries. DoC centre sells gas. Mountain House holds boxes.",
+      "notes": "Arthur's Pass Cafe and Store: limited, expensive groceries. DoC centre sells gas. Mountain House sells Backcountry Cuisine meals. The Chalet Hotel holds food boxes ($30); the Bealey Hotel, on SH73 near the trail, holds them for $10.",
       "osm": "way/297010449"
     },
     {
@@ -600,7 +604,7 @@
       "lon": 171.647261,
       "acceptsBoxes": true,
       "store": "full",
-      "notes": "Two supermarkets, Alpine Sports for dehydrated meals and gas. Snow Denn Lodge holds boxes ($5). Shuttle from Rakaia. Leave at the Rakaia River; the river is a no-ford hazard zone, shuttle required.",
+      "notes": "Four Square and FreshChoice supermarkets; McEwings Methven (formerly Alpine Sports) for dehydrated meals and gas, with a TA discount; Hammer Hardware also sells gas. Snow Denn Lodge holds boxes ($5); Methven Camping Ground and Big Tree Lodge hold them free. Shuttle from Rakaia. Leave at the Rakaia River; the river is a no-ford hazard zone, shuttle required.",
       "osm": "relation/19467816",
       "accessFromKm": 2298.31,
       "accessRoadKm": 48
@@ -612,10 +616,10 @@
       "lon": 171.24259,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "Supermarket and accommodation. About 70 km from the Rangitata via Methven; community shuttle $24. Leave at the Rangitata River; community shuttle $24, book two days ahead.",
+      "notes": "Supermarket and accommodation. About 75 km from the Mesopotamia trailhead via Peel Forest. The $24 community shuttle goes only as far as Peel Forest, on weekday mornings, not on public holidays or 20 Dec-5 Jan; a separate Rangitata bypass shuttle runs between Geraldine, Mesopotamia and the Potts River car park. Leave at the Rangitata River.",
       "osm": "node/173798403",
       "accessFromKm": 2367.8,
-      "accessRoadKm": 70
+      "accessRoadKm": 75
     },
     {
       "name": "Peel Forest",
@@ -624,7 +628,7 @@
       "lon": 171.260376,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "DoC Peel Forest camp and a small store. Homestay offers transport to the trailhead. Leave at the Rangitata River.",
+      "notes": "DoC Peel Forest camp and the Peel Forest Store (small store, cafe, takeaways). Peel Forest Farmstay offers transport to Geraldine and the Mesopotamia trailhead. Leave at the Rangitata River.",
       "osm": "node/2246888431",
       "accessFromKm": 2367.8,
       "accessRoadKm": 50
@@ -660,7 +664,7 @@
       "lon": 170.477727,
       "acceptsBoxes": true,
       "store": "full",
-      "notes": "Large Four Square, cafes. Tailormade Backpackers and Bespoke Bikes receive bounce boxes.",
+      "notes": "Large Four Square, cafes. BeSpoke Bike Tours (8 Simpson Lane) holds bounce boxes.",
       "osm": "node/166733708"
     },
     {
@@ -700,7 +704,7 @@
       "lon": 169.136464,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "New World, Four Square, Mediterranean Market for bulk, Macpac. Full resupply.",
+      "notes": "New World (Dunmore St and Three Parks), Four Square on Ardmore St, Macpac. Full resupply. The Mediterranean Market and the Woolworths Metro have both closed.",
       "osm": "node/175803613"
     },
     {
@@ -710,7 +714,7 @@
       "lon": 168.835076,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Small supermarket and a Night'n Day; limited and expensive. Hourly bus to Queenstown.",
+      "notes": "Four Square at 32 Adamson Dr, 7am-8pm daily, and a Night'n Day on Buckingham St; limited and expensive. Hourly bus to Queenstown.",
       "osm": "node/666995206"
     },
     {
@@ -740,7 +744,7 @@
       "lon": 168.385198,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Glenorchy Hotel general store. About 1.5 hr drive from the Greenstone car park. Leave at the Greenstone car park.",
+      "notes": "Mrs Woolly's General Store, 64 Oban St: groceries, pies and coffee, pricey, about 8:30am-6pm. Glenorchy Hotel for meals. About 1.5 hr drive from the Greenstone car park. Leave at the Greenstone car park.",
       "osm": "node/269675970",
       "accessFromKm": 2733.8,
       "accessRoadKm": 25
@@ -764,7 +768,7 @@
       "lon": 168.234768,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Four Square at 37 Devon St. About 20 km from the Princhester/SH94 junction. Leave at the SH94 / Princhester junction (The Key).",
+      "notes": "No supermarket: the Four Square on Devon St has closed. Bracken Hall cafe and gift shop (33 Devon St, about 9am-5pm) has a small grocery section and NZ Post; Railway Hotel for meals. About 20 km from the Princhester/SH94 junction. Leave at the SH94 / Princhester junction (The Key).",
       "osm": "node/175189703",
       "accessFromKm": 2829.8,
       "accessRoadKm": 20
@@ -776,7 +780,7 @@
       "lon": 167.895161,
       "acceptsBoxes": false,
       "store": "meals",
-      "notes": "Sprig and Thistle coffee caravan at the SH94 junction, Tue-Fri 7am-3pm, Sat 8am-2pm.",
+      "notes": "Sprig and Thistle coffee caravan at the SH94 junction, Tue-Fri 7am-3pm, Sat 8am-2pm, Sundays too from mid-November; seems to close in winter.",
       "osm": "node/4847385240"
     },
     {
@@ -786,7 +790,7 @@
       "lon": 168.031142,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Four Square and a pub. About 9-16 km east of the trail near Birchwood. Leave near Birchwood.",
+      "notes": "Grocery store at 11 Johnston Rd (formerly the Four Square, now independent), about 7am-8:30pm, and a pub. About 9-16 km east of the trail near Birchwood. Leave near Birchwood.",
       "osm": "node/1005301801",
       "accessFromKm": 2912.4,
       "accessRoadKm": 9
@@ -798,7 +802,7 @@
       "lon": 167.997221,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Small supermarket, hotels with backpacker beds. About 12-16 km east of Merrivale Rd. Leave at Merrivale Rd.",
+      "notes": "FreshChoice at 157 Main St (formerly SuperValue), hotels with backpacker beds. About 12-16 km east of Merrivale Rd. Leave at Merrivale Rd.",
       "osm": "node/984610300",
       "accessFromKm": 2960.1,
       "accessRoadKm": 16
@@ -810,7 +814,7 @@
       "lon": 167.689851,
       "acceptsBoxes": false,
       "store": "limited",
-      "notes": "Small supermarket, several lodges. About 26 km west of Merrivale Rd. Leave at Merrivale Rd.",
+      "notes": "Four Square at 73 Main St, 7:30am-9pm daily, several lodges. About 26 km west of Merrivale Rd. Leave at Merrivale Rd.",
       "osm": "node/269099366",
       "accessFromKm": 2943.1,
       "accessRoadKm": 26
@@ -822,7 +826,7 @@
       "lon": 167.914933,
       "acceptsBoxes": false,
       "store": "meals",
-      "notes": "Colac Bay Bakehouse and Cafe with a camping ground; shop operating.",
+      "notes": "Colac Bay Bakehouse & Bar (the former tavern, 15 Colac Bay Rd): bakery, cafe and meals, with a camping ground and small shop.",
       "osm": "way/1014499077"
     },
     {
@@ -832,7 +836,7 @@
       "lon": 168.020269,
       "acceptsBoxes": false,
       "store": "full",
-      "notes": "FreshChoice/SuperValue on Palmerston St, cafes and takeaways. Holiday park.",
+      "notes": "FreshChoice at 163 Palmerston St, cafes and takeaways. Holiday park.",
       "osm": "node/983008811"
     },
     {

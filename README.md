@@ -12,7 +12,7 @@ contain.
 <!-- generated:snapshot -->
 > ### What this is, and how current it is
 >
-> Built on **31 October 2026** from the trust's **2026-27 release (v45)**.
+> Built on **12 December 2026** from the trust's **2026-27 release (v45)**.
 >
 > A scheduled job checks the trust's download page every Monday and opens a pull
 > request when the published files change, so this repository follows the trust
@@ -26,7 +26,7 @@ contain.
 > the trust's own trail notes and closure notices.
 >
 > **The resupply data does not update itself.** It is hand-researched, last
-> revised on **8 September 2026**, and it decays faster than the route does.
+> revised on **12 December 2026**, and it decays faster than the route does.
 > Hut, water and resupply details are a starting point for your own checking,
 > not something to rely on in the field.
 >

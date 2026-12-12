@@ -42,7 +42,7 @@
   </wpt>
   <wpt lat="-35.160413" lon="173.161384">
     <ele>7</ele>
-    <name>Ahipara Holiday Park</name>
+    <name>Ahipara TOP 10 Holiday Park</name>
     <cmt>The Northland Forests</cmt>
     <desc>km 101.5 | Facilities: Accommodation, tent and power sites for campervans and caravans, cabins and a self-contained lodge. | Address: 164-170 Takahe St, Ahipara | Phone: (09) 409 4864 | Website: https://ahiparaholidaypark.co.nz/ | Categories: LodgingBusiness</desc>
     <link href="https://ahiparaholidaypark.co.nz/" />
@@ -64,7 +64,7 @@
     <ele>19</ele>
     <name>Kaitaia</name>
     <cmt>The Northland Forests</cmt>
-    <desc>km 116.0 | Pak&apos;nSave, Bells Produce, two bulk-food shops. 14 km inland from Ahipara; hitch or bus.</desc>
+    <desc>km 116.0 | Pak&apos;nSave, Four Square on Commerce St, Bells Produce, two bulk-food shops. 14 km inland from Ahipara; hitch or bus.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.3</tn:offTrailKm>
@@ -83,7 +83,7 @@
     <ele>20</ele>
     <name>Mangamuka Bridge Dairy</name>
     <cmt>The Northland Forests</cmt>
-    <desc>km 161.3 | Dairy and takeaways on SH1, Mon-Fri 7am-6pm. Phone charging. Snacks only.</desc>
+    <desc>km 161.3 | Dairy and takeaways on SH1, Mon-Fri 7am-5pm, Sat-Sun 8am-3pm; takeaways close 30 min earlier, and hours may be shorter in winter. Phone charging. Snacks only.</desc>
     <type>food</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -142,7 +142,7 @@
     <ele>5.3</ele>
     <name>Paihia</name>
     <cmt>Paihia to Ōpua Coastal Walkway</cmt>
-    <desc>km 245.2 | Woolworths in the centre plus a larger Woolworths at Waitangi. Four Square on Williams Rd.</desc>
+    <desc>km 245.2 | Woolworths on the Waitangi side of town (Puketona Rd / Blackbridge Rd); the small central store has closed. Four Square at 41 Williams Rd, 7:30am-8pm daily.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -154,8 +154,8 @@
     <ele>5.4</ele>
     <name>Paihia Top 10 Holiday Park</name>
     <cmt>Paihia to Ōpua Coastal Walkway</cmt>
-    <desc>km 248.5 | Facilities: Accommodation: powered caravan/campervan sites, tents, Kayak hire, dump station | Address: 1290 State Highway 11, Paihia, | Phone: (09) 402 7678 | Hours: 9:00am - 6:00pm | Website: http://www.beachsideholiday.co.nz | Categories: LodgingBusiness</desc>
-    <link href="http://www.beachsideholiday.co.nz" />
+    <desc>km 248.5 | Facilities: Accommodation: powered caravan/campervan sites, tents, Kayak hire, dump station | Address: 1290 State Highway 11, Paihia, | Phone: (09) 402 7678 | Hours: 9:00am - 6:00pm | Website: https://www.paihiatop10.co.nz/ | Categories: LodgingBusiness</desc>
+    <link href="https://www.paihiatop10.co.nz/" />
     <type>accommodation</type>
   </wpt>
   <wpt lat="-35.312631" lon="174.121422">
@@ -173,7 +173,7 @@
     <ele>5.7</ele>
     <name>Whananaki turnoff</name>
     <cmt>Waikare to Ngunguru</cmt>
-    <desc>km 322.5 | Leave the trail here for Whananaki (resupply), 1.2 km off trail. | Whananaki Superette: limited supplies. Holiday park with a hut for TA walkers.</desc>
+    <desc>km 322.5 | Leave the trail here for Whananaki (resupply), 1.2 km off trail. | Whananaki North Beach Store: limited supplies, takeaway fish and chips, shuts 5pm. Holiday park takes TA walkers on tent sites even when full; dorm cabins.</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>1.2</tn:offTrailKm>
@@ -185,7 +185,7 @@
     <ele>5.7</ele>
     <name>Whananaki</name>
     <cmt>Waikare to Ngunguru</cmt>
-    <desc>km 322.5 | Whananaki Superette: limited supplies. Holiday park with a hut for TA walkers.</desc>
+    <desc>km 322.5 | Whananaki North Beach Store: limited supplies, takeaway fish and chips, shuts 5pm. Holiday park takes TA walkers on tent sites even when full; dorm cabins.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>1.2</tn:offTrailKm>
@@ -221,7 +221,7 @@
     <ele>2</ele>
     <name>Ngunguru</name>
     <cmt>Waikare to Ngunguru</cmt>
-    <desc>km 347.6 | Four Square dairy and takeaway, plus cafes. Limited and expensive.</desc>
+    <desc>km 347.6 | Ngunguru Store (Ngunguru Foodmart, formerly a Four Square), 7am-7pm daily, 200 m off trail. Fish and chips and pizza next door, plus cafes. Limited and expensive.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -263,7 +263,7 @@
   <wpt lat="-35.879312" lon="174.469092">
     <name>Ruakākā turnoff</name>
     <cmt>Bream Bay Walk</cmt>
-    <desc>km 414.1 | Leave the trail here for Ruakākā (town), 1.3 km off trail. | FreshChoice supermarket and takeaways.</desc>
+    <desc>km 414.1 | Leave the trail here for Ruakākā (town), 1.3 km off trail. | FreshChoice supermarket and a Four Square in the town centre on Marsden Point Rd, plus takeaways.</desc>
     <type>town-access</type>
     <extensions>
       <tn:offTrailKm>1.3</tn:offTrailKm>
@@ -274,7 +274,7 @@
   <wpt lat="-35.875436" lon="174.455707">
     <name>Ruakākā</name>
     <cmt>Bream Bay Walk</cmt>
-    <desc>km 414.1 | FreshChoice supermarket and takeaways.</desc>
+    <desc>km 414.1 | FreshChoice supermarket and a Four Square in the town centre on Marsden Point Rd, plus takeaways.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>1.3</tn:offTrailKm>
@@ -284,10 +284,9 @@
   </wpt>
   <wpt lat="-35.905789" lon="174.452677">
     <ele>1.4</ele>
-    <name>Ruakaka Reserve Motor Camp</name>
+    <name>Ruakaka Beach Holiday Park</name>
     <cmt>Bream Bay Walk</cmt>
-    <desc>km 418.0 | Facilities: motor camp | Address: 21 Ruakaka Beach Road | Phone: (09) 432 7590 | Website: http://www.motorcamp.co.nz/ | Categories: RVPark LodgingBusiness</desc>
-    <link href="http://www.motorcamp.co.nz/" />
+    <desc>km 418.0 | Facilities: motor camp | Address: 21 Ruakaka Beach Road | Phone: (09) 432 7590 | Categories: RVPark LodgingBusiness</desc>
     <type>caravan-park</type>
   </wpt>
   <wpt lat="-35.933793" lon="174.459981">
@@ -302,7 +301,7 @@
     <ele>17</ele>
     <name>Waipu</name>
     <cmt>Bream Bay Walk</cmt>
-    <desc>km 428.4 | Four Square, cafes, hotel with budget rooms. Camp Waipu Cove has a dairy.</desc>
+    <desc>km 428.4 | Four Square (7am-8pm daily), cafes, hotel with budget rooms. Camp Waipu Cove has a dairy.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -343,7 +342,7 @@
     <ele>26</ele>
     <name>Mangawhai Heads</name>
     <cmt>Mangawhai to Pākiri</cmt>
-    <desc>km 458.4 | Four Square at 3 Wood St. Holiday park.</desc>
+    <desc>km 458.4 | Four Square at 3 Wood St, 7am-9pm daily. Holiday park.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -355,7 +354,7 @@
     <ele>11</ele>
     <name>Mangawhai</name>
     <cmt>Mangawhai to Pākiri</cmt>
-    <desc>km 462.8 | New World 1 km north of the village, plus a Four Square.</desc>
+    <desc>km 462.8 | New World (83 Molesworth Dr) 1 km north of the village, 7am-9pm daily, plus SuperValue in the village (43 Moir St), 7:30am-8pm daily.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -383,7 +382,7 @@
     <ele>39.7</ele>
     <name>Pākiri Beach Holiday Park</name>
     <cmt>Mt Tamahunga (Te Hīkoi O Te Kiri) Track</cmt>
-    <desc>km 488.1 | Camp store: food, drinks, milk, bread. 9am-5pm summer only.</desc>
+    <desc>km 488.1 | Camp store: food, drinks, milk, bread. 9am-5pm daily, year-round except Christmas Day.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -680,7 +679,7 @@
     <ele>13.5</ele>
     <name>Huntly turnoff</name>
     <cmt>Rangiriri to Huntly</cmt>
-    <desc>km 744.7 | Leave the trail here for Huntly (town), 0.6 km off trail. | Woolworths, about 1 km off trail.</desc>
+    <desc>km 744.7 | Leave the trail here for Huntly (town), 0.6 km off trail. | Woolworths and FreshChoice, about 1 km off trail.</desc>
     <type>town-access</type>
     <extensions>
       <tn:offTrailKm>0.6</tn:offTrailKm>
@@ -692,7 +691,7 @@
     <ele>17.4</ele>
     <name>Huntly</name>
     <cmt>Rangiriri to Huntly</cmt>
-    <desc>km 744.7 | Woolworths, about 1 km off trail.</desc>
+    <desc>km 744.7 | Woolworths and FreshChoice, about 1 km off trail.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.6</tn:offTrailKm>
@@ -784,7 +783,7 @@
     <ele>60</ele>
     <name>Te Kūiti</name>
     <cmt>Te Kūiti to Pureora</cmt>
-    <desc>km 898.8 | New World and SuperValue.</desc>
+    <desc>km 898.8 | New World and FreshChoice (formerly SuperValue).</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.1</tn:offTrailKm>
@@ -919,14 +918,14 @@
     <ele>1241.9</ele>
     <name>Rangipo Hut turnoff</name>
     <cmt>Tongariro Alpine Crossing</cmt>
-    <desc>km 1161.7 | Leave the trail here for Rangipo Hut (hut), 9.8 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1161.7 | Leave the trail here for Rangipo Hut (hut), 9.8 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <type>hut-access</type>
   </wpt>
   <wpt lat="-39.300089" lon="175.623749">
     <ele>1241.9</ele>
     <name>Rangipo Hut</name>
     <cmt>Tongariro Alpine Crossing</cmt>
-    <desc>km 1161.7 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1161.7 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <link href="https://www.doc.govt.nz/link/eee3692307b0468c91d966cdb1efe516.aspx" />
     <type>hut</type>
   </wpt>
@@ -954,14 +953,14 @@
     <ele>1145</ele>
     <name>Blyth Hut turnoff</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1178.4 | Leave the trail here for Blyth Hut (hut), 12.2 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1178.4 | Leave the trail here for Blyth Hut (hut), 12.2 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <type>hut-access</type>
   </wpt>
   <wpt lat="-39.331799" lon="175.524915">
     <ele>1145</ele>
     <name>Blyth Hut</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1178.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1178.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <link href="https://www.doc.govt.nz/link/0ca39d7f38e045778d4cbd32856e5e8e.aspx" />
     <type>hut</type>
   </wpt>
@@ -969,14 +968,14 @@
     <ele>1145</ele>
     <name>Whakapapaiti Hut turnoff</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1178.4 | Leave the trail here for Whakapapaiti Hut (hut), 2.1 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1178.4 | Leave the trail here for Whakapapaiti Hut (hut), 2.1 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <type>hut-access</type>
   </wpt>
   <wpt lat="-39.23758" lon="175.517871">
     <ele>1145</ele>
     <name>Whakapapaiti Hut</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1178.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1178.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <link href="https://www.doc.govt.nz/link/547fba0f237d4b04b58d64c05a1cc4ca.aspx" />
     <type>hut</type>
   </wpt>
@@ -984,14 +983,14 @@
     <ele>1145</ele>
     <name>Mangaehuehu Hut turnoff</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1178.4 | Leave the trail here for Mangaehuehu Hut (hut), 13.9 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1178.4 | Leave the trail here for Mangaehuehu Hut (hut), 13.9 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <type>hut-access</type>
   </wpt>
   <wpt lat="-39.343089" lon="175.55">
     <ele>1145</ele>
     <name>Mangaehuehu Hut</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1178.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1178.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <link href="https://www.doc.govt.nz/link/cd5521b4fd8745d4b72c98459a28e09d.aspx" />
     <type>hut</type>
   </wpt>
@@ -999,14 +998,14 @@
     <ele>1148.7</ele>
     <name>Mangaturuturu Hut turnoff</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1179.5 | Leave the trail here for Mangaturuturu Hut (hut), 8.2 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1179.5 | Leave the trail here for Mangaturuturu Hut (hut), 8.2 km off trail. | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <type>hut-access</type>
   </wpt>
   <wpt lat="-39.297329" lon="175.502028">
     <ele>1148.7</ele>
     <name>Mangaturuturu Hut</name>
     <cmt>Mangatepopo to National Park</cmt>
-    <desc>km 1179.5 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1179.5 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Tongariro National Park | Region: Central North Island</desc>
     <link href="https://www.doc.govt.nz/link/7d07c815afab4174a4293e22866cdda4.aspx" />
     <type>hut</type>
   </wpt>
@@ -1022,7 +1021,7 @@
     <ele>802.2</ele>
     <name>National Park (Waimarino)</name>
     <cmt>National Park to Whanganui River</cmt>
-    <desc>km 1193.2 | Four Square, well stocked with dehydrated meals and gas. First real shop since Whanganui.</desc>
+    <desc>km 1193.2 | Four Square, 7am-7pm daily, well stocked with dehydrated meals and gas. The only real shop between Taumarunui and Whanganui.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>0.4</tn:offTrailKm>
@@ -1034,7 +1033,7 @@
     <ele>119.6</ele>
     <name>Whakahoro</name>
     <cmt>National Park to Whanganui River</cmt>
-    <desc>km 1244.8 | Blue Duck Cafe 8am-3pm Thu-Mon. DoC campsite. Blue Duck Station does meals and accommodation. Accepts resupply boxes.</desc>
+    <desc>km 1244.8 | Blue Duck Cafe 8am-3pm Thu-Mon, closed in August. DoC campsite. Blue Duck Station does meals and accommodation. No shop: the canoe operators (Taumarunui Canoe Hire, Ōwhango Adventures) bring walkers&apos; food boxes to Whakahoro. Accepts resupply boxes.</desc>
     <type>food</type>
     <extensions>
       <tn:offTrailKm>0.4</tn:offTrailKm>
@@ -1205,7 +1204,7 @@
     <ele>20.2</ele>
     <name>Matahiwi</name>
     <cmt>Whanganui River - via Whanganui River</cmt>
-    <desc>km 1335.8 | Matahiwi Gallery and Cafe: coffee, cold drinks, local knowledge.</desc>
+    <desc>km 1335.8 | Matahiwi Gallery Cafe: coffee, cold drinks, local knowledge. Seasonal, October to April, about Wed-Sun 9am-3pm. Cabins and tent sites.</desc>
     <type>food</type>
     <extensions>
       <tn:offTrailKm>0.3</tn:offTrailKm>
@@ -1217,7 +1216,7 @@
     <ele>21</ele>
     <name>Downes Hut</name>
     <cmt>Whanganui River - via Whanganui River</cmt>
-    <desc>km 1352.6 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Whanganui National Park | Region: Manawatu/Whanganui</desc>
+    <desc>km 1352.6 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Whanganui National Park | Region: Manawatu/Whanganui</desc>
     <link href="https://www.doc.govt.nz/link/e7545c0b272d40de9218b860bd5b2b48.aspx" />
     <type>hut</type>
   </wpt>
@@ -1253,7 +1252,7 @@
     <ele>46</ele>
     <name>Bulls</name>
     <cmt>Bulls to Feilding</cmt>
-    <desc>km 1462.1 | Four Square at 114 Bridge St, plus takeaways.</desc>
+    <desc>km 1462.1 | Four Square at 92-102 Bridge St, 7am-8pm (Sun from 8am), plus takeaways.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -1273,7 +1272,7 @@
     <ele>70</ele>
     <name>Feilding</name>
     <cmt>Bulls to Feilding</cmt>
-    <desc>km 1483.7 | New World, Bin Inn. Friday farmers market. 2-3 km off trail.</desc>
+    <desc>km 1483.7 | New World, Woolworths, Bin Inn. Friday farmers market. 2-3 km off trail.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -1330,7 +1329,7 @@
     <ele>111.4</ele>
     <name>Levin turnoff</name>
     <cmt>Palmerston North to Poads Road</cmt>
-    <desc>km 1573.1 | Leave the trail here for Levin (town), 9.0 km off trail. | Pak&apos;nSave, New World, Woolworths. About 9 km off trail. Leave at Poads Rd.</desc>
+    <desc>km 1573.1 | Leave the trail here for Levin (town), 9.0 km off trail. | Pak&apos;nSave, New World, Woolworths. About 9 km off trail. Leave at Poads Rd. Makahika Outdoor Pursuits Centre (865 Gladstone Rd), near the trail, holds bounce boxes free and takes New World Levin online deliveries.</desc>
     <type>town-access</type>
     <extensions>
       <tn:offTrailKm>9.0</tn:offTrailKm>
@@ -1342,7 +1341,7 @@
     <ele>111.4</ele>
     <name>Levin</name>
     <cmt>Palmerston North to Poads Road</cmt>
-    <desc>km 1573.1 | Pak&apos;nSave, New World, Woolworths. About 9 km off trail. Leave at Poads Rd.</desc>
+    <desc>km 1573.1 | Pak&apos;nSave, New World, Woolworths. About 9 km off trail. Leave at Poads Rd. Makahika Outdoor Pursuits Centre (865 Gladstone Rd), near the trail, holds bounce boxes free and takes New World Levin online deliveries.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>9.0</tn:offTrailKm>
@@ -1430,7 +1429,7 @@
     <ele>2</ele>
     <name>Paraparaumu Beach</name>
     <cmt>Kāpiti Coast</cmt>
-    <desc>km 1656.3 | Cafes, shops and a small supermarket.</desc>
+    <desc>km 1656.3 | Four Square at 16 Seaview Rd, 8am-8pm daily. Cafes and shops.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.1</tn:offTrailKm>
@@ -1584,7 +1583,7 @@
     <ele>8.9</ele>
     <name>Havelock Holiday Park</name>
     <cmt>Anakiwa to Pelorus Bridge</cmt>
-    <desc>km 1829.0 | Facilities: Accommodation: basic cabins, tent sites, powered caravan/campervan sites, dump station | Address: 24 Inglis Street, Havelock | Phone: 021 082 67068 | Website: https://www.havelockholidaypark.kiwi/#/ | Categories: LodgingBusiness</desc>
+    <desc>km 1829.0 | Facilities: Accommodation: basic cabins, tent sites, powered caravan/campervan sites, dump station | Address: 24 Inglis Street, Havelock | Phone: 03 574 2339 | Website: https://www.havelockholidaypark.kiwi/#/ | Categories: LodgingBusiness</desc>
     <link href="https://www.havelockholidaypark.kiwi/#/" />
     <type>accommodation</type>
   </wpt>
@@ -1763,7 +1762,7 @@
     <ele>640</ele>
     <name>St Arnaud</name>
     <cmt>Richmond Alpine Track</cmt>
-    <desc>km 1990.5 | General store and 24 hr NPD station; DoC centre sells gas and dehydrated meals. Alpine Lodge holds parcels ($15-30). Expensive. Accepts resupply boxes.</desc>
+    <desc>km 1990.5 | General store and 24 hr NPD station; DoC centre sells gas and dehydrated meals. Alpine Lodge holds parcels ($15, $20 large box), whether or not you stay. Expensive. Accepts resupply boxes.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -1798,7 +1797,7 @@
     <ele>620</ele>
     <name>Coldwater Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2000.2 | Category: Standard | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: No | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
+    <desc>km 2000.2 | Category: Standard | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
     <link href="https://www.doc.govt.nz/link/ec243547389e4a94b83f927a8a98afa9.aspx" />
     <type>hut</type>
   </wpt>
@@ -1806,7 +1805,7 @@
     <ele>621</ele>
     <name>Lakehead Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2001.0 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
+    <desc>km 2001.0 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
     <link href="https://www.doc.govt.nz/link/9f587ce82e1844828f736a7c2dbc5a67.aspx" />
     <type>hut</type>
   </wpt>
@@ -1829,7 +1828,7 @@
     <ele>813.3</ele>
     <name>John Tait Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2015.5 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
+    <desc>km 2015.5 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
     <link href="https://www.doc.govt.nz/link/9365d0e637ea4bc59f3dd2692b942f7c.aspx" />
     <type>hut</type>
   </wpt>
@@ -1837,7 +1836,7 @@
     <ele>1319</ele>
     <name>Upper Travers Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2021.8 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
+    <desc>km 2021.8 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
     <link href="https://www.doc.govt.nz/link/ed5dfe642ef840c7bac4187bef46cb08.aspx" />
     <type>hut</type>
   </wpt>
@@ -1845,7 +1844,7 @@
     <ele>679.9</ele>
     <name>West Sabine Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2029.9 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
+    <desc>km 2029.9 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
     <link href="https://www.doc.govt.nz/link/9bd89fc2385b420a88ef166676c48f6d.aspx" />
     <type>hut</type>
   </wpt>
@@ -1853,7 +1852,7 @@
     <ele>1191.9</ele>
     <name>Blue Lake Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2037.1 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
+    <desc>km 2037.1 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. | Place: Nelson Lakes National Park | Region: Nelson/Tasman</desc>
     <link href="https://www.doc.govt.nz/link/0f9daff8b2c44b1a9c2260c216c7f236.aspx" />
     <type>hut</type>
   </wpt>
@@ -1899,7 +1898,7 @@
     <ele>888</ele>
     <name>Anne Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2079.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. Bookings required from 18th November | Place: St James Conservation Area | Region: Canterbury</desc>
+    <desc>km 2079.4 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass. Bookings required from 18th November | Place: St James Conservation Area | Region: Canterbury</desc>
     <link href="https://www.doc.govt.nz/link/6382f58f66104b849fd0cc8b6d4e885a.aspx" />
     <type>hut</type>
   </wpt>
@@ -1945,7 +1944,7 @@
     <ele>791.6</ele>
     <name>Boyle Flat Hut</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2096.9 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: St James Conservation Area | Region: Canterbury</desc>
+    <desc>km 2096.9 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: St James Conservation Area | Region: Canterbury</desc>
     <link href="https://www.doc.govt.nz/link/c298b98968594849a80ad6f77caee3f9.aspx" />
     <type>hut</type>
   </wpt>
@@ -1973,7 +1972,7 @@
     <ele>582.7</ele>
     <name>Boyle Campsite</name>
     <cmt>Waiau Pass Track</cmt>
-    <desc>km 2109.3 | Category: Standard | Facilities: Non-powered/tent sites, Water from tap - not treated, boil before use, Wheelchair accessible with assistance, Toilets - non-flush, Toilets, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Lake Sumner Forest Park | Region: Canterbury</desc>
+    <desc>km 2109.3 | Category: Standard | Facilities: Non-powered/tent sites, Water from tap - not treated, boil before use, Wheelchair accessible with assistance, Toilets - non-flush, Toilets, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Lake Sumner Forest Park | Region: Canterbury</desc>
     <link href="https://www.doc.govt.nz/link/6dcec8a03cce41b48e73eceec1bf47f0.aspx" />
     <type>campsite</type>
   </wpt>
@@ -2013,7 +2012,7 @@
     <ele>639.6</ele>
     <name>Hope Kiwi Lodge</name>
     <cmt>Boyle to Arthur&apos;s Pass</cmt>
-    <desc>km 2136.6 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Lake Sumner Forest Park | Region: Canterbury</desc>
+    <desc>km 2136.6 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Lake Sumner Forest Park | Region: Canterbury</desc>
     <link href="https://www.doc.govt.nz/link/b390bd24951444bc8de66e23e2ce547a.aspx" />
     <type>hut</type>
   </wpt>
@@ -2093,7 +2092,7 @@
     <ele>721</ele>
     <name>Arthur&apos;s Pass turnoff</name>
     <cmt>Boyle to Arthur&apos;s Pass</cmt>
-    <desc>km 2222.2 | Leave the trail here for Arthur&apos;s Pass (resupply), 4.5 km off trail. | Arthur&apos;s Pass Cafe and Store: limited, expensive groceries. DoC centre sells gas. Mountain House holds boxes. Accepts resupply boxes.</desc>
+    <desc>km 2222.2 | Leave the trail here for Arthur&apos;s Pass (resupply), 4.5 km off trail. | Arthur&apos;s Pass Cafe and Store: limited, expensive groceries. DoC centre sells gas. Mountain House sells Backcountry Cuisine meals. The Chalet Hotel holds food boxes ($30); the Bealey Hotel, on SH73 near the trail, holds them for $10. Accepts resupply boxes.</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>4.5</tn:offTrailKm>
@@ -2105,7 +2104,7 @@
     <ele>721</ele>
     <name>Arthur&apos;s Pass</name>
     <cmt>Boyle to Arthur&apos;s Pass</cmt>
-    <desc>km 2222.2 | Arthur&apos;s Pass Cafe and Store: limited, expensive groceries. DoC centre sells gas. Mountain House holds boxes. Accepts resupply boxes.</desc>
+    <desc>km 2222.2 | Arthur&apos;s Pass Cafe and Store: limited, expensive groceries. DoC centre sells gas. Mountain House sells Backcountry Cuisine meals. The Chalet Hotel holds food boxes ($30); the Bealey Hotel, on SH73 near the trail, holds them for $10. Accepts resupply boxes.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>4.5</tn:offTrailKm>
@@ -2157,7 +2156,7 @@
     <ele>779</ele>
     <name>Hamilton Hut</name>
     <cmt>Arthur&apos;s Pass to Rakaia River</cmt>
-    <desc>km 2250.1 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Craigieburn Forest Park | Region: Canterbury</desc>
+    <desc>km 2250.1 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | Place: Craigieburn Forest Park | Region: Canterbury</desc>
     <link href="https://www.doc.govt.nz/link/4a41150c50884c8aac115ac9f6e1038c.aspx" />
     <type>hut</type>
   </wpt>
@@ -2184,7 +2183,7 @@
     <ele>370.3</ele>
     <name>Methven turnoff</name>
     <cmt>Arthur&apos;s Pass to Rakaia River</cmt>
-    <desc>km 2298.3 | Leave the trail here for Methven (town), 48.0 km off trail. | Two supermarkets, Alpine Sports for dehydrated meals and gas. Snow Denn Lodge holds boxes ($5). Shuttle from Rakaia. Leave at the Rakaia River; the river is a no-ford hazard zone, shuttle required. Accepts resupply boxes.</desc>
+    <desc>km 2298.3 | Leave the trail here for Methven (town), 48.0 km off trail. | Four Square and FreshChoice supermarkets; McEwings Methven (formerly Alpine Sports) for dehydrated meals and gas, with a TA discount; Hammer Hardware also sells gas. Snow Denn Lodge holds boxes ($5); Methven Camping Ground and Big Tree Lodge hold them free. Shuttle from Rakaia. Leave at the Rakaia River; the river is a no-ford hazard zone, shuttle required. Accepts resupply boxes.</desc>
     <type>town-access</type>
     <extensions>
       <tn:offTrailKm>48.0</tn:offTrailKm>
@@ -2196,7 +2195,7 @@
     <ele>370.3</ele>
     <name>Methven</name>
     <cmt>Arthur&apos;s Pass to Rakaia River</cmt>
-    <desc>km 2298.3 | Two supermarkets, Alpine Sports for dehydrated meals and gas. Snow Denn Lodge holds boxes ($5). Shuttle from Rakaia. Leave at the Rakaia River; the river is a no-ford hazard zone, shuttle required. Accepts resupply boxes.</desc>
+    <desc>km 2298.3 | Four Square and FreshChoice supermarkets; McEwings Methven (formerly Alpine Sports) for dehydrated meals and gas, with a TA discount; Hammer Hardware also sells gas. Snow Denn Lodge holds boxes ($5); Methven Camping Ground and Big Tree Lodge hold them free. Shuttle from Rakaia. Leave at the Rakaia River; the river is a no-ford hazard zone, shuttle required. Accepts resupply boxes.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>48.0</tn:offTrailKm>
@@ -2262,10 +2261,10 @@
     <ele>558</ele>
     <name>Geraldine turnoff</name>
     <cmt>Rakaia River to Rangitata River</cmt>
-    <desc>km 2367.8 | Leave the trail here for Geraldine (town), 70.0 km off trail. | Supermarket and accommodation. About 70 km from the Rangitata via Methven; community shuttle $24. Leave at the Rangitata River; community shuttle $24, book two days ahead.</desc>
+    <desc>km 2367.8 | Leave the trail here for Geraldine (town), 75.0 km off trail. | Supermarket and accommodation. About 75 km from the Mesopotamia trailhead via Peel Forest. The $24 community shuttle goes only as far as Peel Forest, on weekday mornings, not on public holidays or 20 Dec-5 Jan; a separate Rangitata bypass shuttle runs between Geraldine, Mesopotamia and the Potts River car park. Leave at the Rangitata River.</desc>
     <type>town-access</type>
     <extensions>
-      <tn:offTrailKm>70.0</tn:offTrailKm>
+      <tn:offTrailKm>75.0</tn:offTrailKm>
       <tn:acceptsBoxes>false</tn:acceptsBoxes>
       <tn:store>full</tn:store>
     </extensions>
@@ -2274,10 +2273,10 @@
     <ele>558</ele>
     <name>Geraldine</name>
     <cmt>Rakaia River to Rangitata River</cmt>
-    <desc>km 2367.8 | Supermarket and accommodation. About 70 km from the Rangitata via Methven; community shuttle $24. Leave at the Rangitata River; community shuttle $24, book two days ahead.</desc>
+    <desc>km 2367.8 | Supermarket and accommodation. About 75 km from the Mesopotamia trailhead via Peel Forest. The $24 community shuttle goes only as far as Peel Forest, on weekday mornings, not on public holidays or 20 Dec-5 Jan; a separate Rangitata bypass shuttle runs between Geraldine, Mesopotamia and the Potts River car park. Leave at the Rangitata River.</desc>
     <type>town</type>
     <extensions>
-      <tn:offTrailKm>70.0</tn:offTrailKm>
+      <tn:offTrailKm>75.0</tn:offTrailKm>
       <tn:acceptsBoxes>false</tn:acceptsBoxes>
       <tn:store>full</tn:store>
     </extensions>
@@ -2286,7 +2285,7 @@
     <ele>558</ele>
     <name>Peel Forest turnoff</name>
     <cmt>Rakaia River to Rangitata River</cmt>
-    <desc>km 2367.8 | Leave the trail here for Peel Forest (resupply), 50.0 km off trail. | DoC Peel Forest camp and a small store. Homestay offers transport to the trailhead. Leave at the Rangitata River.</desc>
+    <desc>km 2367.8 | Leave the trail here for Peel Forest (resupply), 50.0 km off trail. | DoC Peel Forest camp and the Peel Forest Store (small store, cafe, takeaways). Peel Forest Farmstay offers transport to Geraldine and the Mesopotamia trailhead. Leave at the Rangitata River.</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>50.0</tn:offTrailKm>
@@ -2298,7 +2297,7 @@
     <ele>558</ele>
     <name>Peel Forest</name>
     <cmt>Rakaia River to Rangitata River</cmt>
-    <desc>km 2367.8 | DoC Peel Forest camp and a small store. Homestay offers transport to the trailhead. Leave at the Rangitata River.</desc>
+    <desc>km 2367.8 | DoC Peel Forest camp and the Peel Forest Store (small store, cafe, takeaways). Peel Forest Farmstay offers transport to Geraldine and the Mesopotamia trailhead. Leave at the Rangitata River.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>50.0</tn:offTrailKm>
@@ -2389,7 +2388,7 @@
     <ele>721.5</ele>
     <name>Lake Tekapo</name>
     <cmt>Two Thumb Track</cmt>
-    <desc>km 2442.1 | Large Four Square, cafes. Tailormade Backpackers and Bespoke Bikes receive bounce boxes. Accepts resupply boxes.</desc>
+    <desc>km 2442.1 | Large Four Square, cafes. BeSpoke Bike Tours (8 Simpson Lane) holds bounce boxes. Accepts resupply boxes.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -2524,7 +2523,7 @@
     <ele>280</ele>
     <name>Wānaka</name>
     <cmt>Glendhu Bay Track</cmt>
-    <desc>km 2639.0 | New World, Four Square, Mediterranean Market for bulk, Macpac. Full resupply.</desc>
+    <desc>km 2639.0 | New World (Dunmore St and Three Parks), Four Square on Ardmore St, Macpac. Full resupply. The Mediterranean Market and the Woolworths Metro have both closed.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.1</tn:offTrailKm>
@@ -2597,7 +2596,7 @@
     <ele>419.5</ele>
     <name>Arrowtown</name>
     <cmt>Wakatipu Track</cmt>
-    <desc>km 2704.4 | Small supermarket and a Night&apos;n Day; limited and expensive. Hourly bus to Queenstown.</desc>
+    <desc>km 2704.4 | Four Square at 32 Adamson Dr, 7am-8pm daily, and a Night&apos;n Day on Buckingham St; limited and expensive. Hourly bus to Queenstown.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>0.4</tn:offTrailKm>
@@ -2678,7 +2677,7 @@
     <ele>319.4</ele>
     <name>Glenorchy turnoff</name>
     <cmt>Mavora Walkway</cmt>
-    <desc>km 2733.8 | Leave the trail here for Glenorchy (resupply), 25.0 km off trail. | Glenorchy Hotel general store. About 1.5 hr drive from the Greenstone car park. Leave at the Greenstone car park.</desc>
+    <desc>km 2733.8 | Leave the trail here for Glenorchy (resupply), 25.0 km off trail. | Mrs Woolly&apos;s General Store, 64 Oban St: groceries, pies and coffee, pricey, about 8:30am-6pm. Glenorchy Hotel for meals. About 1.5 hr drive from the Greenstone car park. Leave at the Greenstone car park.</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>25.0</tn:offTrailKm>
@@ -2690,7 +2689,7 @@
     <ele>319.4</ele>
     <name>Glenorchy</name>
     <cmt>Mavora Walkway</cmt>
-    <desc>km 2733.8 | Glenorchy Hotel general store. About 1.5 hr drive from the Greenstone car park. Leave at the Greenstone car park.</desc>
+    <desc>km 2733.8 | Mrs Woolly&apos;s General Store, 64 Oban St: groceries, pies and coffee, pricey, about 8:30am-6pm. Glenorchy Hotel for meals. About 1.5 hr drive from the Greenstone car park. Leave at the Greenstone car park.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>25.0</tn:offTrailKm>
@@ -2718,7 +2717,7 @@
     <ele>514.9</ele>
     <name>Greenstone Hut</name>
     <cmt>Mavora Walkway</cmt>
-    <desc>km 2748.0 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Click on the Greenstone Campsite icon for information about camping outside the hut.  Booking is required. | Place: Greenstone and Caples Conservation Areas | Region: Otago</desc>
+    <desc>km 2748.0 | Category: Serviced | Facilities: Heating, Mattresses, Toilets - flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Click on the Greenstone Campsite icon for information about camping outside the hut.  Booking is required. | Place: Greenstone and Caples Conservation Areas | Region: Otago</desc>
     <link href="https://www.doc.govt.nz/link/6046aa0f0dbc46438ad03f376b189eee.aspx" />
     <type>hut</type>
   </wpt>
@@ -2797,7 +2796,7 @@
     <ele>339.7</ele>
     <name>Mossburn turnoff</name>
     <cmt>Mararoa River Track</cmt>
-    <desc>km 2829.8 | Leave the trail here for Mossburn (resupply), 20.0 km off trail. | Four Square at 37 Devon St. About 20 km from the Princhester/SH94 junction. Leave at the SH94 / Princhester junction (The Key).</desc>
+    <desc>km 2829.8 | Leave the trail here for Mossburn (resupply), 20.0 km off trail. | No supermarket: the Four Square on Devon St has closed. Bracken Hall cafe and gift shop (33 Devon St, about 9am-5pm) has a small grocery section and NZ Post; Railway Hotel for meals. About 20 km from the Princhester/SH94 junction. Leave at the SH94 / Princhester junction (The Key).</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>20.0</tn:offTrailKm>
@@ -2809,7 +2808,7 @@
     <ele>339.7</ele>
     <name>Mossburn</name>
     <cmt>Mararoa River Track</cmt>
-    <desc>km 2829.8 | Four Square at 37 Devon St. About 20 km from the Princhester/SH94 junction. Leave at the SH94 / Princhester junction (The Key).</desc>
+    <desc>km 2829.8 | No supermarket: the Four Square on Devon St has closed. Bracken Hall cafe and gift shop (33 Devon St, about 9am-5pm) has a small grocery section and NZ Post; Railway Hotel for meals. About 20 km from the Princhester/SH94 junction. Leave at the SH94 / Princhester junction (The Key).</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>20.0</tn:offTrailKm>
@@ -2821,7 +2820,7 @@
     <ele>339.7</ele>
     <name>The Key (Princhester) turnoff</name>
     <cmt>Mararoa River Track</cmt>
-    <desc>km 2829.8 | Leave the trail here for The Key (Princhester) (food), 3.1 km off trail. | Sprig and Thistle coffee caravan at the SH94 junction, Tue-Fri 7am-3pm, Sat 8am-2pm.</desc>
+    <desc>km 2829.8 | Leave the trail here for The Key (Princhester) (food), 3.1 km off trail. | Sprig and Thistle coffee caravan at the SH94 junction, Tue-Fri 7am-3pm, Sat 8am-2pm, Sundays too from mid-November; seems to close in winter.</desc>
     <type>food-access</type>
     <extensions>
       <tn:offTrailKm>3.1</tn:offTrailKm>
@@ -2833,7 +2832,7 @@
     <ele>339.7</ele>
     <name>The Key (Princhester)</name>
     <cmt>Mararoa River Track</cmt>
-    <desc>km 2829.8 | Sprig and Thistle coffee caravan at the SH94 junction, Tue-Fri 7am-3pm, Sat 8am-2pm.</desc>
+    <desc>km 2829.8 | Sprig and Thistle coffee caravan at the SH94 junction, Tue-Fri 7am-3pm, Sat 8am-2pm, Sundays too from mid-November; seems to close in winter.</desc>
     <type>food</type>
     <extensions>
       <tn:offTrailKm>3.1</tn:offTrailKm>
@@ -2876,7 +2875,7 @@
     <ele>376</ele>
     <name>Nightcaps turnoff</name>
     <cmt>Birchwood to Merrivale</cmt>
-    <desc>km 2912.4 | Leave the trail here for Nightcaps (resupply), 9.0 km off trail. | Four Square and a pub. About 9-16 km east of the trail near Birchwood. Leave near Birchwood.</desc>
+    <desc>km 2912.4 | Leave the trail here for Nightcaps (resupply), 9.0 km off trail. | Grocery store at 11 Johnston Rd (formerly the Four Square, now independent), about 7am-8:30pm, and a pub. About 9-16 km east of the trail near Birchwood. Leave near Birchwood.</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>9.0</tn:offTrailKm>
@@ -2888,7 +2887,7 @@
     <ele>376</ele>
     <name>Nightcaps</name>
     <cmt>Birchwood to Merrivale</cmt>
-    <desc>km 2912.4 | Four Square and a pub. About 9-16 km east of the trail near Birchwood. Leave near Birchwood.</desc>
+    <desc>km 2912.4 | Grocery store at 11 Johnston Rd (formerly the Four Square, now independent), about 7am-8:30pm, and a pub. About 9-16 km east of the trail near Birchwood. Leave near Birchwood.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>9.0</tn:offTrailKm>
@@ -2900,7 +2899,7 @@
     <ele>629.7</ele>
     <name>Tuatapere turnoff</name>
     <cmt>Longwood Forest Track</cmt>
-    <desc>km 2943.1 | Leave the trail here for Tuatapere (resupply), 26.0 km off trail. | Small supermarket, several lodges. About 26 km west of Merrivale Rd. Leave at Merrivale Rd.</desc>
+    <desc>km 2943.1 | Leave the trail here for Tuatapere (resupply), 26.0 km off trail. | Four Square at 73 Main St, 7:30am-9pm daily, several lodges. About 26 km west of Merrivale Rd. Leave at Merrivale Rd.</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>26.0</tn:offTrailKm>
@@ -2912,7 +2911,7 @@
     <ele>629.7</ele>
     <name>Tuatapere</name>
     <cmt>Longwood Forest Track</cmt>
-    <desc>km 2943.1 | Small supermarket, several lodges. About 26 km west of Merrivale Rd. Leave at Merrivale Rd.</desc>
+    <desc>km 2943.1 | Four Square at 73 Main St, 7:30am-9pm daily, several lodges. About 26 km west of Merrivale Rd. Leave at Merrivale Rd.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>26.0</tn:offTrailKm>
@@ -2924,7 +2923,7 @@
     <ele>79</ele>
     <name>Otautau turnoff</name>
     <cmt>Longwood Forest Track</cmt>
-    <desc>km 2960.1 | Leave the trail here for Otautau (resupply), 16.0 km off trail. | Small supermarket, hotels with backpacker beds. About 12-16 km east of Merrivale Rd. Leave at Merrivale Rd.</desc>
+    <desc>km 2960.1 | Leave the trail here for Otautau (resupply), 16.0 km off trail. | FreshChoice at 157 Main St (formerly SuperValue), hotels with backpacker beds. About 12-16 km east of Merrivale Rd. Leave at Merrivale Rd.</desc>
     <type>resupply-access</type>
     <extensions>
       <tn:offTrailKm>16.0</tn:offTrailKm>
@@ -2936,7 +2935,7 @@
     <ele>79</ele>
     <name>Otautau</name>
     <cmt>Longwood Forest Track</cmt>
-    <desc>km 2960.1 | Small supermarket, hotels with backpacker beds. About 12-16 km east of Merrivale Rd. Leave at Merrivale Rd.</desc>
+    <desc>km 2960.1 | FreshChoice at 157 Main St (formerly SuperValue), hotels with backpacker beds. About 12-16 km east of Merrivale Rd. Leave at Merrivale Rd.</desc>
     <type>resupply</type>
     <extensions>
       <tn:offTrailKm>16.0</tn:offTrailKm>
@@ -2964,7 +2963,7 @@
     <ele>7.5</ele>
     <name>Colac Bay turnoff</name>
     <cmt>Tīhaka Beach Track</cmt>
-    <desc>km 2996.5 | Leave the trail here for Colac Bay (food), 1.4 km off trail. | Colac Bay Bakehouse and Cafe with a camping ground; shop operating.</desc>
+    <desc>km 2996.5 | Leave the trail here for Colac Bay (food), 1.4 km off trail. | Colac Bay Bakehouse &amp; Bar (the former tavern, 15 Colac Bay Rd): bakery, cafe and meals, with a camping ground and small shop.</desc>
     <type>food-access</type>
     <extensions>
       <tn:offTrailKm>1.4</tn:offTrailKm>
@@ -2976,7 +2975,7 @@
     <ele>7</ele>
     <name>Colac Bay</name>
     <cmt>Tīhaka Beach Track</cmt>
-    <desc>km 2996.5 | Colac Bay Bakehouse and Cafe with a camping ground; shop operating.</desc>
+    <desc>km 2996.5 | Colac Bay Bakehouse &amp; Bar (the former tavern, 15 Colac Bay Rd): bakery, cafe and meals, with a camping ground and small shop.</desc>
     <type>food</type>
     <extensions>
       <tn:offTrailKm>1.4</tn:offTrailKm>
@@ -2996,7 +2995,7 @@
     <ele>2</ele>
     <name>Riverton</name>
     <cmt>Oreti Beach Track</cmt>
-    <desc>km 3007.6 | FreshChoice/SuperValue on Palmerston St, cafes and takeaways. Holiday park.</desc>
+    <desc>km 3007.6 | FreshChoice at 163 Palmerston St, cafes and takeaways. Holiday park.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.1</tn:offTrailKm>
