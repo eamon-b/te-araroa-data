@@ -386,6 +386,208 @@
       },
       "reason": "DOC made this hut bookable from 1 November 2026: its DOC page shows \"Bookings required\" and an online booking link. This is a real booking, not the online Backcountry Hut Ticket for non-bookable huts. The trust's record still says No.",
       "source": "https://www.doc.govt.nz/link/c4c0cef1b00541e29d54b1868c31a10c.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{16218A1E-895E-42D8-916F-D1F8C25E24CA}",
+      "trustName": "Rangipo Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/eee3692307b0468c91d966cdb1efe516.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{2D6F1DE7-614C-4BFA-A8FD-C7E297348135}",
+      "trustName": "Blyth Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/0ca39d7f38e045778d4cbd32856e5e8e.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{0E8E673D-77B9-492D-97DE-FB7CE260981B}",
+      "trustName": "Whakapapaiti Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/547fba0f237d4b04b58d64c05a1cc4ca.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{F1C75F6D-19EF-4244-870D-4A9683363FC3}",
+      "trustName": "Mangaehuehu Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/cd5521b4fd8745d4b72c98459a28e09d.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{A75C745F-41A8-4D1E-8DCC-53402FF7F999}",
+      "trustName": "Mangaturuturu Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/7d07c815afab4174a4293e22866cdda4.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{6A04EEA4-5A9E-4EC4-82A2-CA72756744B7}",
+      "trustName": "Downes Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/e7545c0b272d40de9218b860bd5b2b48.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{C2F8AED5-B83A-4408-A824-E0D322A37F72}",
+      "trustName": "Lakehead Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/9f587ce82e1844828f736a7c2dbc5a67.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{7E7AE708-0D5C-43FF-902B-2C09A2ED7137}",
+      "trustName": "John Tait Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/9365d0e637ea4bc59f3dd2692b942f7c.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{4DD4ABBB-458B-4298-8AFD-C56DD9615BD8}",
+      "trustName": "Upper Travers Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/ed5dfe642ef840c7bac4187bef46cb08.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{069424AA-D983-42CF-9C30-5E36FB5A6B3A}",
+      "trustName": "West Sabine Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/9bd89fc2385b420a88ef166676c48f6d.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{DC75B996-7EAE-4B4B-B20D-F08A8891B6FD}",
+      "trustName": "Blue Lake Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/0f9daff8b2c44b1a9c2260c216c7f236.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{B9BB6025-9892-4C23-8888-367477EFE1F1}",
+      "trustName": "Anne Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/6382f58f66104b849fd0cc8b6d4e885a.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{EC20E65E-C676-4A58-979A-AF908B72844C}",
+      "trustName": "Boyle Flat Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/c298b98968594849a80ad6f77caee3f9.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{3F57744D-54F2-4465-8E30-A5FCFDC5D9AC}",
+      "trustName": "Boyle Campsite",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/6dcec8a03cce41b48e73eceec1bf47f0.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{535F8865-7968-434D-A3C3-6051E77B18AE}",
+      "trustName": "Hope Kiwi Lodge",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/b390bd24951444bc8de66e23e2ce547a.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{8B80A382-62BA-4E76-BA37-CE9B6563B7A1}",
+      "trustName": "Hamilton Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/4a41150c50884c8aac115ac9f6e1038c.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{AFA566FF-134C-4436-BAFE-7B1FA1D44C8E}",
+      "trustName": "Greenstone Hut",
+      "set": {
+        "Bookable": "Yes"
+      },
+      "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+      "source": "https://www.doc.govt.nz/link/6046aa0f0dbc46438ad03f376b189eee.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{31E80302-8E05-4A49-94E5-282C8B033F61}",
+      "trustName": "Coldwater Hut",
+      "set": {
+        "Bookable": "Yes",
+        "Booking Required": "Yes"
+      },
+      "reason": "DOC has opened this hut to online booking: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record still says Bookable: No and Booking Required: No.",
+      "source": "https://www.doc.govt.nz/link/ec243547389e4a94b83f927a8a98afa9.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
+    },
+    {
+      "globalId": "{07970B3B-CAAF-4E5C-A0FE-2B0C78EDB893}",
+      "trustName": "Paihia Top 10 Holiday Park",
+      "set": {
+        "website": "https://www.paihiatop10.co.nz/"
+      },
+      "reason": "The trust's link, www.beachsideholiday.co.nz, now only redirects to the park's own domain.",
+      "source": "https://www.paihiatop10.co.nz/"
+    },
+    {
+      "globalId": "{87D1BEFF-DCF9-4440-A2C5-3B76E9DBD18D}",
+      "trustName": "Ahipara Holiday Park",
+      "set": {
+        "name": "Ahipara TOP 10 Holiday Park"
+      },
+      "reason": "Renamed: the park has joined the TOP 10 group, and its own site and top10.co.nz both use the new name, at the same web address the trust links.",
+      "source": "https://ahiparaholidaypark.co.nz/ ; https://top10.co.nz/park/northland/ahipara-top-10-holiday-park/"
+    },
+    {
+      "globalId": "{3404D329-8EDE-4AC6-9DB6-0484746C5915}",
+      "trustName": "Ruakaka Reserve Motor Camp",
+      "set": {
+        "name": "Ruakaka Beach Holiday Park"
+      },
+      "remove": [
+        "website"
+      ],
+      "reason": "The trust's website, www.motorcamp.co.nz, now serves \"No website configured at this address\". The park still trades, as Ruakaka Beach Holiday Park - the name in every current listing and in the trust's own facebook_page field - with the same phone number.",
+      "source": "https://northlandnz.com/listing/ruakaka-beach-holiday-park ; https://book.isite.nz/ruakaka-beach-holiday-park"
+    },
+    {
+      "globalId": "{A6DF97C1-1C33-47FF-9D32-A81A8BF52D77}",
+      "trustName": "Havelock Holiday Park",
+      "set": {
+        "phone": "03 574 2339"
+      },
+      "reason": "The park's own site gives its phone as +64 3 574 2339; the mobile number in the trust's record appears nowhere on it.",
+      "source": "https://www.havelockholidaypark.kiwi/"
     }
   ]
 }

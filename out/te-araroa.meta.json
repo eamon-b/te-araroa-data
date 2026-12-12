@@ -40,7 +40,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-10-31T03:30:20.805Z",
+  "generatedAt": "2026-12-12T04:40:33.115Z",
   "source": {
     "fetchedAt": "2026-09-08",
     "files": [
@@ -88,7 +88,7 @@
       },
       "acceptsBoxes": 13,
       "boxOnly": 1,
-      "researchedAt": "2026-09-08"
+      "researchedAt": "2026-12-12"
     },
     "longestCarries": [
       {
@@ -992,7 +992,7 @@
       }
     },
     {
-      "name": "Ahipara Holiday Park",
+      "name": "Ahipara TOP 10 Holiday Park",
       "type": "accommodation",
       "source": "Private",
       "km": 101.507,
@@ -1006,7 +1006,7 @@
       "island": "North",
       "bunks": null,
       "fields": {
-        "name": "Ahipara Holiday Park",
+        "name": "Ahipara TOP 10 Holiday Park",
         "tags": "Accommodation, tent and power sites for campervans and caravans, cabins and a self-contained lodge.",
         "website": "https://ahiparaholidaypark.co.nz/",
         "physical_address": "164-170 Takahe St, Ahipara",
@@ -1018,6 +1018,15 @@
         "globalid": "{87D1BEFF-DCF9-4440-A2C5-3B76E9DBD18D}",
         "created_date": "4/07/2024 2:04:57 am",
         "last_edited_date": "5/07/2024 12:34:27 am"
+      },
+      "correction": {
+        "replaced": {
+          "name": "Ahipara Holiday Park"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "Renamed: the park has joined the TOP 10 group, and its own site and top10.co.nz both use the new name, at the same web address the trust links.",
+        "source": "https://ahiparaholidaypark.co.nz/ ; https://top10.co.nz/park/northland/ahipara-top-10-holiday-park/"
       }
     },
     {
@@ -1301,7 +1310,7 @@
       "fields": {
         "name": "Paihia Top 10 Holiday Park",
         "tags": "Accommodation: powered caravan/campervan sites, tents, Kayak hire, dump station",
-        "website": "http://www.beachsideholiday.co.nz",
+        "website": "https://www.paihiatop10.co.nz/",
         "physical_address": "1290 State Highway 11, Paihia,",
         "phone": "(09) 402 7678",
         "opening_hours": "9:00am - 6:00pm",
@@ -1312,6 +1321,15 @@
         "globalid": "{07970B3B-CAAF-4E5C-A0FE-2B0C78EDB893}",
         "created_date": "4/07/2024 2:04:57 am",
         "last_edited_date": "4/07/2024 11:46:17 pm"
+      },
+      "correction": {
+        "replaced": {
+          "website": "http://www.beachsideholiday.co.nz"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "The trust's link, www.beachsideholiday.co.nz, now only redirects to the park's own domain.",
+        "source": "https://www.paihiatop10.co.nz/"
       }
     },
     {
@@ -1446,7 +1464,7 @@
       }
     },
     {
-      "name": "Ruakaka Reserve Motor Camp",
+      "name": "Ruakaka Beach Holiday Park",
       "type": "caravan-park",
       "source": "Private",
       "km": 417.999,
@@ -1460,9 +1478,8 @@
       "island": "North",
       "bunks": null,
       "fields": {
-        "name": "Ruakaka Reserve Motor Camp",
+        "name": "Ruakaka Beach Holiday Park",
         "tags": "motor camp",
-        "website": "http://www.motorcamp.co.nz/",
         "physical_address": "21 Ruakaka Beach Road",
         "phone": "(09) 432 7590",
         "facebook_page": "https://www.facebook.com/ruakakabeach.holidaypark/",
@@ -1472,6 +1489,17 @@
         "globalid": "{3404D329-8EDE-4AC6-9DB6-0484746C5915}",
         "created_date": "4/07/2024 2:04:57 am",
         "last_edited_date": "5/07/2024 1:12:51 am"
+      },
+      "correction": {
+        "replaced": {
+          "name": "Ruakaka Reserve Motor Camp"
+        },
+        "removed": [
+          "website"
+        ],
+        "moved": {},
+        "reason": "The trust's website, www.motorcamp.co.nz, now serves \"No website configured at this address\". The park still trades, as Ruakaka Beach Holiday Park - the name in every current listing and in the trust's own facebook_page field - with the same phone number.",
+        "source": "https://northlandnz.com/listing/ruakaka-beach-holiday-park ; https://book.isite.nz/ruakaka-beach-holiday-park"
       }
     },
     {
@@ -2942,7 +2970,7 @@
       "fields": {
         "Place": "Tongariro National Park",
         "Region": "Central North Island",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/42132202453a4761a5ee23f7c16b2481.jpg",
@@ -2966,6 +2994,15 @@
         "Discount": "20",
         "create_dt": "18/11/2025 3:37:35 am",
         "last_edit_dt": "18/11/2025 3:56:45 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/eee3692307b0468c91d966cdb1efe516.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -3032,7 +3069,7 @@
       "fields": {
         "Place": "Tongariro National Park",
         "Region": "Central North Island",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/d3de447e6ddf499394ccdf3adb88b0a7.aspx",
@@ -3055,6 +3092,15 @@
         "Discount": "20",
         "create_dt": "18/11/2025 3:37:35 am",
         "last_edit_dt": "18/11/2025 3:58:08 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/0ca39d7f38e045778d4cbd32856e5e8e.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -3074,7 +3120,7 @@
       "fields": {
         "Place": "Tongariro National Park",
         "Region": "Central North Island",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/1753837d4fea44e8813276b0c414e466.jpg",
@@ -3098,6 +3144,15 @@
         "Discount": "20",
         "create_dt": "18/11/2025 3:37:35 am",
         "last_edit_dt": "18/11/2025 3:58:03 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/547fba0f237d4b04b58d64c05a1cc4ca.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -3117,7 +3172,7 @@
       "fields": {
         "Place": "Tongariro National Park",
         "Region": "Central North Island",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/938e1655066c4eda9a7a51e232371812.aspx",
@@ -3141,6 +3196,15 @@
         "Discount": "20",
         "create_dt": "18/11/2025 3:37:35 am",
         "last_edit_dt": "18/11/2025 3:56:34 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/cd5521b4fd8745d4b72c98459a28e09d.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -3160,7 +3224,7 @@
       "fields": {
         "Place": "Tongariro National Park",
         "Region": "Central North Island",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/7281e3113beb480f8029be27ab3cc093.jpg",
@@ -3184,6 +3248,15 @@
         "Discount": "20",
         "create_dt": "18/11/2025 3:37:35 am",
         "last_edit_dt": "18/11/2025 3:57:52 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/7d07c815afab4174a4293e22866cdda4.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -3904,7 +3977,7 @@
       "fields": {
         "Place": "Whanganui National Park",
         "Region": "Manawatu/Whanganui",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/d1626d9c7cff4dd9a024c98f48eea6a1.jpg",
@@ -3928,6 +4001,15 @@
         "Discount": "20",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "30/06/2025 2:54:42 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/e7545c0b272d40de9218b860bd5b2b48.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -5054,13 +5136,22 @@
         "tags": "Accommodation: basic cabins, tent sites, powered caravan/campervan sites, dump station",
         "website": "https://www.havelockholidaypark.kiwi/#/",
         "physical_address": "24 Inglis Street, Havelock",
-        "phone": "021 082 67068",
+        "phone": "03 574 2339",
         "categories": "LodgingBusiness",
         "creator": "teararoa.gis",
         "last_editor": "Gabrielle.Claridge@herengaanuku.govt.nz",
         "globalid": "{A6DF97C1-1C33-47FF-9D32-A81A8BF52D77}",
         "created_date": "4/07/2024 2:04:57 am",
         "last_edited_date": "5/07/2024 12:41:36 am"
+      },
+      "correction": {
+        "replaced": {
+          "phone": "021 082 67068"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "The park's own site gives its phone as +64 3 574 2339; the mobile number in the trust's record appears nowhere on it.",
+        "source": "https://www.havelockholidaypark.kiwi/"
       }
     },
     {
@@ -6059,7 +6150,7 @@
       "fields": {
         "Place": "Nelson Lakes National Park",
         "Region": "Nelson/Tasman",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/7e53ee4a299a46ba9782d719428a9efe.jpg",
@@ -6079,10 +6170,20 @@
         "Category": "Standard",
         "Type": "Hut",
         "TA Pass Source": "Spatially derived",
-        "Booking Required": "No",
+        "Booking Required": "Yes",
         "Discount": "100",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "31/07/2024 9:52:25 pm"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No",
+          "Booking Required": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC has opened this hut to online booking: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record still says Bookable: No and Booking Required: No.",
+        "source": "https://www.doc.govt.nz/link/ec243547389e4a94b83f927a8a98afa9.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6102,7 +6203,7 @@
       "fields": {
         "Place": "Nelson Lakes National Park",
         "Region": "Nelson/Tasman",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/fbceb8efc955433d8061261c1ca6dc1d.jpg",
@@ -6127,6 +6228,15 @@
         "More Info": "Camping next to hut included in The Trail Pass.",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "12/08/2025 2:01:01 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/9f587ce82e1844828f736a7c2dbc5a67.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6190,7 +6300,7 @@
       "fields": {
         "Place": "Nelson Lakes National Park",
         "Region": "Nelson/Tasman",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/caa32c7925b249afaeae4e24d4ee0e31.jpg",
@@ -6215,6 +6325,15 @@
         "More Info": "Camping next to hut included in The Trail Pass.",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "12/08/2025 2:01:01 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/9365d0e637ea4bc59f3dd2692b942f7c.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6234,7 +6353,7 @@
       "fields": {
         "Place": "Nelson Lakes National Park",
         "Region": "Nelson/Tasman",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/c5c9e383ae9541a482ab3a3fc4ce65ec.jpg",
@@ -6259,6 +6378,15 @@
         "More Info": "Camping next to hut included in The Trail Pass.",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "12/08/2025 2:01:01 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/ed5dfe642ef840c7bac4187bef46cb08.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6278,7 +6406,7 @@
       "fields": {
         "Place": "Nelson Lakes National Park",
         "Region": "Nelson/Tasman",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/f29b8178024c49029767cff1d8db7500.jpg",
@@ -6303,6 +6431,15 @@
         "More Info": "Camping next to hut included in The Trail Pass.",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "12/08/2025 2:01:01 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/9bd89fc2385b420a88ef166676c48f6d.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6322,7 +6459,7 @@
       "fields": {
         "Place": "Nelson Lakes National Park",
         "Region": "Nelson/Tasman",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/465df1e9969d45d4984e182268653a04.aspx",
@@ -6347,6 +6484,15 @@
         "More Info": "Camping next to hut included in The Trail Pass.",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "12/08/2025 2:01:01 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/0f9daff8b2c44b1a9c2260c216c7f236.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6507,7 +6653,7 @@
       "fields": {
         "Place": "St James Conservation Area",
         "Region": "Canterbury",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/f953775a365f4e9ca12ec69b36fa95a1.jpg",
@@ -6532,6 +6678,15 @@
         "More Info": "Camping next to hut included in The Trail Pass. Bookings required from 18th November",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "12/08/2025 2:01:01 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/6382f58f66104b849fd0cc8b6d4e885a.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6682,7 +6837,7 @@
       "fields": {
         "Place": "St James Conservation Area",
         "Region": "Canterbury",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/f41f63f4f67e4073af828d631e03b132.jpg",
@@ -6706,6 +6861,15 @@
         "Discount": "20",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "30/06/2025 2:51:25 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/c298b98968594849a80ad6f77caee3f9.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6797,7 +6961,7 @@
       "fields": {
         "Place": "Lake Sumner Forest Park",
         "Region": "Canterbury",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Non-powered/tent sites, Water from tap - not treated, boil before use, Wheelchair accessible with assistance, Toilets - non-flush, Toilets, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/778a1d81a6fa43d994bbb625b3da2607.jpg",
@@ -6821,6 +6985,15 @@
         "Discount": "100",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "31/07/2024 9:52:25 pm"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/6dcec8a03cce41b48e73eceec1bf47f0.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -6901,7 +7074,7 @@
       "fields": {
         "Place": "Lake Sumner Forest Park",
         "Region": "Canterbury",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/9a43ba253c96417ba857454f60652d3d.jpg",
@@ -6925,6 +7098,15 @@
         "Discount": "20",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "30/06/2025 2:51:59 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/b390bd24951444bc8de66e23e2ce547a.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -7614,7 +7796,7 @@
       "fields": {
         "Place": "Craigieburn Forest Park",
         "Region": "Canterbury",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/10f31274e9924f4fa4a3d6a6558c8775.aspx",
@@ -7638,6 +7820,15 @@
         "Discount": "20",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "30/06/2025 2:53:16 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/4a41150c50884c8aac115ac9f6e1038c.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
@@ -7923,7 +8114,7 @@
       "lat": -44.092104,
       "lon": 171.24259,
       "elevation": 558,
-      "offTrailMeters": 70000,
+      "offTrailMeters": 75000,
       "accessLat": -43.57723,
       "accessLon": 170.953682,
       "section": "Rakaia River to Rangitata River",
@@ -9115,7 +9306,7 @@
       "fields": {
         "Place": "Greenstone and Caples Conservation Areas",
         "Region": "Otago",
-        "Bookable": "No",
+        "Bookable": "Yes",
         "Facilities": "Heating, Mattresses, Toilets - flush, Water from tap - not treated, boil before use, Water supply",
         "Has alerts": "Refer to DOC website for current alerts",
         "URL to thumbnail": "https://www.doc.govt.nz/thumbs/large/link/c0bb106246ef480ca79f829c7b018ddd.jpg",
@@ -9140,6 +9331,15 @@
         "More Info": "Click on the Greenstone Campsite icon for information about camping outside the hut.  Booking is required.",
         "create_dt": "31/07/2024 9:52:06 pm",
         "last_edit_dt": "12/03/2026 1:00:39 am"
+      },
+      "correction": {
+        "replaced": {
+          "Bookable": "No"
+        },
+        "removed": [],
+        "moved": {},
+        "reason": "DOC now takes bookings for this site online: its page says \"Bookings required\" and links to bookings.doc.govt.nz, with bookings open to 30 June 2027. The trust's record already says Booking Required: Yes but still says Bookable: No.",
+        "source": "https://www.doc.govt.nz/link/6046aa0f0dbc46438ad03f376b189eee.aspx ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/more-doc-huts-go-online-as-booking-and-payment-gets-easier/"
       }
     },
     {
