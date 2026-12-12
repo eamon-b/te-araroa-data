@@ -322,7 +322,11 @@ are kept, with `Off trail m` recording the detour.
 - `.github/workflows/refresh.yml` — the weekly check. The route is assembled once in the
   trust's southbound chainage; `writeDirection` is the only part that knows
   there is more than one way to walk it, and is called once per direction.
-- `docs/` — the project page.
+- `docs/` — the project page. Its map draws NZ Topo50 from LINZ Basemaps
+  when `docs/linz.js` supplies a key, and OpenTopoMap otherwise. `npm run docs`
+  (and so `npm run build`) writes that file from `LINZ_API_KEY`, in the
+  environment or in `.env`, and leaves it alone when there is no key - a
+  Basemaps key is meant for browser use, so it is published with the page.
 
 The generic KML/KMZ reading lives in `gpx-tools` so the next trail that ships a
 KMZ does not need it rewritten.

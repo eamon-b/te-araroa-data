@@ -123,6 +123,113 @@ h1 {
 }
 .map-note { font-size: 13px; color: var(--muted); margin: 0 0 36px; }
 
+/* Fullscreen. The shell goes fullscreen rather than the map, so the hint and
+   the legend come with it. iPhone Safari has no element fullscreen at all, so
+   the same class doubles as a fixed overlay that fills the viewport there. */
+.map-shell.is-full {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  margin: 0;
+  background: var(--panel);
+}
+.map-shell:fullscreen { background: var(--panel); }
+.map-shell.is-full #map,
+.map-shell:fullscreen #map {
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+}
+body.map-locked { overflow: hidden; }
+.map-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: #fff;
+  color: #333;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+.map-btn:hover { background: #f4f4f4; }
+.map-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.map-btn svg { width: 18px; height: 18px; }
+
+/* Points of interest: a coloured disc with a white glyph, so a hut, a tent and
+   a shopping trolley read as what they are before you click anything. */
+.poi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1.5px solid #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+  transition: transform 0.15s;
+}
+.poi svg { width: 68%; height: 68%; display: block; }
+.poi-box {
+  position: absolute;
+  top: -5px;
+  right: -6px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #6d4fb8;
+  border: 1.5px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.poi-box svg { width: 9px; height: 9px; }
+.poi-turnoff {
+  border-radius: 50%;
+  background: #fff;
+  border: 2.5px solid;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.8);
+}
+.poi-end {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.45);
+}
+.poi-end svg { width: 62%; height: 62%; }
+/* At regional zoom there are a lot of these, so they shrink until you are close
+   enough to tell neighbours apart. */
+.zoom-far .leaflet-marker-pane .poi { transform: scale(0.72); }
+.zoom-far .leaflet-marker-pane .poi-box { display: none; }
+.leaflet-marker-icon:hover .poi { transform: scale(1.2); }
+
+.map-legend {
+  background: rgba(255,255,255,0.95);
+  color: #222;
+  border-radius: 6px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.25);
+  font-size: 12px;
+  line-height: 1.3;
+}
+.map-legend summary {
+  cursor: pointer;
+  padding: 6px 10px;
+  font-weight: 600;
+  list-style: none;
+  user-select: none;
+}
+.map-legend summary::-webkit-details-marker { display: none; }
+.map-legend summary::before { content: "▸ "; color: #888; }
+.map-legend[open] summary::before { content: "▾ "; }
+.map-legend ul { list-style: none; margin: 0; padding: 0 10px 8px; }
+.map-legend li { display: flex; align-items: center; gap: 8px; padding: 2px 0; white-space: nowrap; }
+.map-legend li .poi, .map-legend li .poi-turnoff { flex: none; position: relative; }
+.map-legend .legend-rule { border-top: 1px solid #ddd; margin: 4px 0; }
+.leaflet-popup-content .poi-head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.leaflet-popup-content .poi-head .poi { flex: none; position: relative; }
+.leaflet-popup-content .poi-notes { margin-top: 6px; color: #333; max-width: 260px; }
+
 /* Direction switch. One control, sitting above the map because it governs both
    the map and the Download table further down. */
 .dirbar {
@@ -227,7 +334,7 @@ footer {
   </p>
 <!-- generated:badges -->
   <span class="badge">2026-27 release (v45)</span>
-  <span class="badge">built 31 October 2026</span>
+  <span class="badge">built 12 December 2026</span>
   <span class="badge"><a href="https://github.com/eamon-b/te-araroa-data">Source on GitHub</a></span>
 <!-- /generated:badges -->
 </header>
@@ -242,7 +349,7 @@ footer {
   </p>
   <p>
     The resupply data is the exception: it is researched by hand, last revised
-    8 September 2026, and it does not update itself at all.
+    12 December 2026, and it does not update itself at all.
   </p>
   <p>
     Before you walk, get the current files from
@@ -278,8 +385,13 @@ footer {
 </div>
 <p class="map-note">
 <!-- generated:mapnote -->
-  Simplified for the web to 7,101 points. Huts and campsites in green, resupply
-  in orange, and the ringed markers are where this direction starts and finishes.
+  Simplified for the web to 7,101 points. Zoom in and each site is drawn
+  as what it is - a hut, a tent, a trolley for a full resupply, a basket for a
+  small store - with a purple parcel badge where it holds resupply boxes; the
+  key in the corner names them all. Closer in still, the map switches to a
+  topographic style with contours, and the button under the zoom controls
+  makes it full screen. The flag and the chequered marker are where this
+  direction starts and finishes.
   The six dashed links along the route are the places the walking route
   stops and starts again; click one to see what crosses it. The
   70 small ringed markers on the route are turnoffs — where you leave
@@ -397,15 +509,253 @@ footer {
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<!-- Sets window.LINZ_API_KEY, written by src/docs.ts; without it the map uses OpenTopoMap. -->
+<script src="linz.js"></script>
 <script>
 const hint = document.getElementById('zoom-hint');
-const map = L.map('map', { scrollWheelZoom: false }).setView([-41.0, 173.0], 5);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  maxZoom: 17,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-}).addTo(map);
+const map = L.map('map', { scrollWheelZoom: false, maxZoom: 17 }).setView([-41.0, 173.0], 5);
 
-const RESUPPLY = new Set(['town', 'resupply', 'food', 'accommodation', 'caravan-park']);
+// ------------------------------------------------------------ base layers
+
+// At country scale contours are noise, and the topo style's labels are small and
+// busy; at the scale you would plan a day's walk they are the whole point. So the
+// default follows the zoom: streets out, topo with contours in. Either can be
+// pinned from the layer switcher.
+const OSM_ATTRIBUTION =
+  '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+const streets = () => L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 17,
+  attribution: OSM_ATTRIBUTION
+});
+const openTopo = () => L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+  maxZoom: 17,
+  subdomains: 'abc',
+  attribution: OSM_ATTRIBUTION +
+    ', <a href="https://viewfinderpanoramas.org/">SRTM</a> &middot; style &copy; ' +
+    '<a href="https://opentopomap.org">OpenTopoMap</a> ' +
+    '(<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)'
+});
+// NZ Topo50 is the map New Zealand trampers actually carry: 20 m contours,
+// huts, tracks and fords as LINZ surveys them. It needs a Basemaps key, which
+// docs/linz.js supplies; without one the page falls back to OpenTopoMap, whose
+// contours come from SRTM and whose tracks come from OSM.
+const LINZ_KEY = window.LINZ_API_KEY || '';
+const linzTopo = () => L.tileLayer(
+  'https://basemaps.linz.govt.nz/v1/tiles/topo-raster/WebMercatorQuad/{z}/{x}/{y}.webp?api=' +
+    encodeURIComponent(LINZ_KEY), {
+    maxZoom: 17,
+    attribution: 'NZ Topo50 &copy; <a href="https://www.linz.govt.nz/">LINZ</a> ' +
+      '(<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)'
+  });
+const topo = LINZ_KEY ? linzTopo : openTopo;
+const CONTOUR_ZOOM = 11;
+
+/** A base layer that is streets below CONTOUR_ZOOM and topo from there in. */
+const AutoBase = L.LayerGroup.extend({
+  initialize() {
+    L.LayerGroup.prototype.initialize.call(this);
+    this._streets = streets();
+    this._topo = topo();
+  },
+  onAdd(m) {
+    L.LayerGroup.prototype.onAdd.call(this, m);
+    m.on('zoomend', this._sync, this);
+    this._sync();
+  },
+  onRemove(m) {
+    m.off('zoomend', this._sync, this);
+    L.LayerGroup.prototype.onRemove.call(this, m);
+  },
+  _sync() {
+    const want = this._map.getZoom() >= CONTOUR_ZOOM ? this._topo : this._streets;
+    const other = want === this._topo ? this._streets : this._topo;
+    if (!this.hasLayer(want)) this.addLayer(want);
+    if (this.hasLayer(other)) this.removeLayer(other);
+  }
+});
+
+const autoBase = new AutoBase().addTo(map);
+const baseLayers = { 'Auto (contours when zoomed in)': autoBase, 'Streets': streets() };
+if (LINZ_KEY) baseLayers['NZ Topo50 (LINZ)'] = linzTopo();
+baseLayers['OpenTopoMap'] = openTopo();
+L.control.layers(baseLayers, null, { position: 'topright' }).addTo(map);
+
+// ------------------------------------------------------------- fullscreen
+
+const shell = document.querySelector('.map-shell');
+const ICON_EXPAND = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" ' +
+  'stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+const ICON_SHRINK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" ' +
+  'stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+
+const isFull = () => shell.classList.contains('is-full');
+const FullscreenControl = L.Control.extend({
+  options: { position: 'topleft' },
+  onAdd() {
+    const bar = L.DomUtil.create('div', 'leaflet-bar');
+    const button = L.DomUtil.create('button', 'map-btn', bar);
+    button.type = 'button';
+    this._button = button;
+    this._render();
+    L.DomEvent.disableClickPropagation(bar);
+    L.DomEvent.on(button, 'click', () => setFullscreen(!isFull()));
+    return bar;
+  },
+  _render() {
+    const full = isFull();
+    this._button.innerHTML = full ? ICON_SHRINK : ICON_EXPAND;
+    this._button.title = full ? 'Exit full screen (Esc)' : 'Full screen';
+    this._button.setAttribute('aria-label', this._button.title);
+  }
+});
+const fullscreenControl = new FullscreenControl().addTo(map);
+
+function applyFullscreen(full) {
+  shell.classList.toggle('is-full', full);
+  document.body.classList.toggle('map-locked', full);
+  // The page scrolls past a small map with the wheel; a map that fills the
+  // screen has nothing to scroll past, so there the wheel zooms.
+  if (full) map.scrollWheelZoom.enable();
+  else map.scrollWheelZoom.disable();
+  fullscreenControl._render();
+  const key = document.querySelector('.map-legend');
+  if (key) key.open = full && window.matchMedia('(min-width: 640px)').matches;
+  map.invalidateSize();
+}
+
+function setFullscreen(full) {
+  applyFullscreen(full);
+  // The real Fullscreen API hides the browser chrome too, where there is one;
+  // where there is not (iPhone), the fixed overlay above is the whole effect.
+  if (full && shell.requestFullscreen && !document.fullscreenElement) {
+    shell.requestFullscreen().catch(() => {});
+  } else if (!full && document.fullscreenElement) {
+    document.exitFullscreen().catch(() => {});
+  }
+}
+
+// Esc in real fullscreen is handled by the browser, which leaves without asking
+// us; follow it out. In the overlay fallback, Esc is ours to handle.
+document.addEventListener('fullscreenchange', () => {
+  if (!document.fullscreenElement && isFull()) applyFullscreen(false);
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && isFull() && !document.fullscreenElement) applyFullscreen(false);
+});
+
+// ------------------------------------------------------------ site icons
+
+// Glyphs drawn on a 24-unit grid in white strokes, so they survive at 16 px.
+const GLYPHS = {
+  hut: '<path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10M10 20v-5h4v5"/>',
+  tent: '<path d="M2.5 20h19M4.5 20 12 5l7.5 15M12 20l-3-5.5M12 20l3-5.5"/>',
+  cart: '<path d="M2.5 4h2.5l2.3 10.5h10.4L20 7.5H6"/>' +
+    '<circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/>',
+  basket: '<path d="M5 9h14l-1.5 11h-11zM8.5 9 11 4M15.5 9 13 4"/>',
+  cup: '<path d="M4.5 10h11v4a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM15.5 11h1.5a2.5 2.5 0 0 1 0 5h-1.5M8 3.5v3M11.5 3.5v3"/>',
+  box: '<path d="M3.5 8 12 4l8.5 4v8.5L12 20.5l-8.5-4zM3.5 8 12 12l8.5-4M12 12v8.5"/>',
+  bed: '<path d="M3 6v13M3 14h18v5M21 14a3 3 0 0 0-3-3h-7v3"/><circle cx="7" cy="11.5" r="1.6"/>',
+  caravan: '<path d="M3 16.5V8.5a2 2 0 0 1 2-2h10a5 5 0 0 1 5 5v5zM20 16.5h2M6 9.5h4v3H6z"/>' +
+    '<circle cx="9" cy="17.5" r="2"/>',
+  flag: '<path d="M6 21V4M6 4h11l-2.5 4L17 12H6"/>',
+  finish: '<path d="M6 21V4M6 4h12v8H6M6 8h12M10 4v8M14 4v8"/>'
+};
+const escapeHtml = (text) => String(text).replace(/[&<>"']/g, (c) =>
+  ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const svg = (glyph, extra) =>
+  '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" ' +
+  'stroke-linecap="round" stroke-linejoin="round"' + (extra || '') + '>' + GLYPHS[glyph] + '</svg>';
+
+// What each site is drawn as, and what the popup calls it. A resupply point is
+// drawn by what it sells, not by its type: a station that holds your box and a
+// town with a supermarket are both "resupply", and planning hangs on telling
+// them apart.
+const STYLES = {
+  hut: { glyph: 'hut', colour: '#2f6b4f', label: 'Hut' },
+  campsite: { glyph: 'tent', colour: '#4f9a5f', label: 'Campsite' },
+  full: { glyph: 'cart', colour: '#c2410c', label: 'Full resupply' },
+  limited: { glyph: 'basket', colour: '#e07b17', label: 'Small store / dairy' },
+  meals: { glyph: 'cup', colour: '#9a6a2a', label: 'Café, pub or meals only' },
+  none: { glyph: 'box', colour: '#6d4fb8', label: 'Parcel pick-up only' },
+  accommodation: { glyph: 'bed', colour: '#2b62c4', label: 'Accommodation' },
+  'caravan-park': { glyph: 'caravan', colour: '#0e7490', label: 'Holiday park' }
+};
+const styleFor = (p) =>
+  (p.source === 'Resupply' && STYLES[p.store]) || STYLES[p.kind] ||
+  (p.kind === 'hut' ? STYLES.hut : STYLES.campsite);
+
+const PRIORITY = { full: 600, limited: 500, meals: 400, none: 400, hut: 300, campsite: 200 };
+
+const discHtml = (style, size, boxes) =>
+  '<div class="poi" style="width:' + size + 'px;height:' + size + 'px;background:' + style.colour + '">' +
+    svg(style.glyph) +
+    (boxes ? '<span class="poi-box" title="Holds resupply boxes">' + svg('box', ' stroke-width="3"') + '</span>' : '') +
+  '</div>';
+
+function siteIcon(p) {
+  const style = styleFor(p);
+  // Full resupply is the decision you plan around, so it is drawn largest.
+  const size = p.store === 'full' ? 24 : 20;
+  return L.divIcon({
+    className: '',
+    html: discHtml(style, size, p.acceptsBoxes),
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
+    popupAnchor: [0, -size / 2]
+  });
+}
+
+function turnoffIcon(p) {
+  const style = p.forStore ? STYLES[p.forStore] : (STYLES[p.forKind] || STYLES.campsite);
+  return L.divIcon({
+    className: '',
+    html: '<div class="poi-turnoff" style="width:11px;height:11px;border-color:' + style.colour + '"></div>',
+    iconSize: [11, 11],
+    iconAnchor: [5.5, 5.5]
+  });
+}
+
+function endIcon(glyph, colour) {
+  return L.divIcon({
+    className: '',
+    html: '<div class="poi-end" style="width:28px;height:28px;background:' + colour + '">' + svg(glyph) + '</div>',
+    iconSize: [28, 28],
+    iconAnchor: [14, 14]
+  });
+}
+
+const LegendControl = L.Control.extend({
+  options: { position: 'bottomleft' },
+  onAdd() {
+    const box = L.DomUtil.create('details', 'map-legend');
+    // Folded on the page, where the map is short; open in full screen, where
+    // there is room for it.
+    box.open = isFull() && window.matchMedia('(min-width: 640px)').matches;
+    this._box = box;
+    const row = (icon, text) => '<li>' + icon + '<span>' + text + '</span></li>';
+    const disc = (key) => discHtml(STYLES[key], 18, false);
+    box.innerHTML =
+      '<summary>Key</summary><ul>' +
+      row(disc('full'), STYLES.full.label) +
+      row(disc('limited'), STYLES.limited.label) +
+      row(disc('meals'), STYLES.meals.label) +
+      row(disc('none'), STYLES.none.label) +
+      row('<div class="poi" style="width:18px;height:18px;background:#999;position:relative">' +
+        '<span class="poi-box">' + svg('box', ' stroke-width="3"') + '</span></div>', 'Holds resupply boxes') +
+      '<li class="legend-rule"></li>' +
+      row(disc('hut'), STYLES.hut.label) +
+      row(disc('campsite'), STYLES.campsite.label) +
+      row(disc('accommodation'), STYLES.accommodation.label) +
+      row(disc('caravan-park'), STYLES['caravan-park'].label) +
+      '<li class="legend-rule"></li>' +
+      row('<div class="poi-turnoff" style="width:11px;height:11px;margin:0 3.5px;border-color:#c2410c"></div>',
+        'Turnoff from the trail') +
+      '</ul>';
+    L.DomEvent.disableClickPropagation(box);
+    L.DomEvent.disableScrollPropagation(box);
+    return box;
+  }
+});
 
 // --------------------------------------------------------------- direction
 
@@ -500,9 +850,16 @@ fetch('data/overview.geojson')
     // Leaflet draws one line per stretch and joins none of them. Drawn as a
     // single line, this is what put a straight line across Cook Strait, the
     // Rakaia, the Rangitata and Lake Wakatipu on this map.
+    // A pale casing under the line, so it stays readable over the topo
+    // style's hill shading and its own red and black tracks.
+    L.geoJSON(geo, {
+      filter: (f) => f.properties.kind === 'route',
+      style: { color: '#fff', weight: 6, opacity: 0.75 },
+      interactive: false
+    }).addTo(map);
     const route = L.geoJSON(geo, {
       filter: (f) => f.properties.kind === 'route',
-      style: { color: routeColour, weight: 2.5, opacity: 0.9 }
+      style: { color: routeColour, weight: 3, opacity: 0.95 }
     }).addTo(map);
 
     // And the breaks themselves, dashed, so it reads as the trail stopping
@@ -531,12 +888,23 @@ fetch('data/overview.geojson')
         : 'km ' + km;
       // A turnoff's own name means nothing without the place it serves and how
       // far away that is - those two facts are the whole point of the marker.
-      const what = p.kind === 'access'
-        ? 'turnoff for ' + p.forKind + ' &middot; ' + p.offTrailKm + ' km off trail'
-        : p.kind + (p.offTrailKm >= 0.5 ? ' &middot; ' + p.offTrailKm + ' km off trail' : '');
-      return '<strong>' + p.name + '</strong><br>' +
-        what + ' &middot; ' + line + '<br>' +
-        '<span style="color:#777">' + p.section + '</span>';
+      if (p.kind === 'access') {
+        const served = p.forStore ? STYLES[p.forStore] : (STYLES[p.forKind] || STYLES.campsite);
+        return '<strong>' + p.name + '</strong><br>' +
+          'turnoff for ' + served.label.toLowerCase() + ' &middot; ' + p.offTrailKm + ' km off trail' +
+          ' &middot; ' + line + '<br>' +
+          '<span style="color:#777">' + p.section + '</span>';
+      }
+      const style = styleFor(p);
+      const facts = [style.label];
+      if (p.bunks) facts.push(p.bunks + ' bunks');
+      if (p.offTrailKm >= 0.5) facts.push(p.offTrailKm + ' km off trail');
+      facts.push(line);
+      return '<div class="poi-head">' + discHtml(style, 22, p.acceptsBoxes) +
+          '<strong>' + p.name + '</strong></div>' +
+        facts.join(' &middot; ') + '<br>' +
+        '<span style="color:#777">' + p.section + '</span>' +
+        (p.notes ? '<div class="poi-notes">' + escapeHtml(p.notes) + '</div>' : '');
     };
 
     // The tie between a turnoff and the place it serves. Dotted and off the
@@ -545,28 +913,28 @@ fetch('data/overview.geojson')
     // along the route, a tie runs away from it and is nothing you walk.
     const links = L.geoJSON(geo, {
       filter: (f) => f.properties.kind === 'access-link',
-      style: { color: '#b07a52', weight: 1, opacity: 0.55, dashArray: '1 3' }
+      style: { color: '#b07a52', weight: 1.2, opacity: 0.7, dashArray: '1 4' }
     });
 
     const sites = L.geoJSON(geo, {
       filter: (f) => f.geometry.type === 'Point',
       pointToLayer: (f, latlng) => {
+        const p = f.properties;
         // Turnoffs sit on the route, so they are drawn hollow: a ring on the
-        // line reads as a junction, where another filled dot would read as one
-        // more place to stop.
-        if (f.properties.kind === 'access') {
-          return L.circleMarker(latlng, {
-            radius: 3.5, color: '#d4571f', weight: 2,
-            fillOpacity: 1, fillColor: '#fff'
-          });
+        // line reads as a junction, where another icon would read as one more
+        // place to stop. The ring takes the colour of what it leads to.
+        if (p.kind === 'access') {
+          return L.marker(latlng, { icon: turnoffIcon(p), title: p.name, zIndexOffset: -100 });
         }
-        const resupply = RESUPPLY.has(f.properties.kind);
-        return L.circleMarker(latlng, {
-          radius: resupply ? 4.5 : 3,
-          color: resupply ? '#d4571f' : '#2f6b4f',
-          weight: 1.5,
-          fillOpacity: 0.75,
-          fillColor: resupply ? '#f0a06a' : '#7fbfa0'
+        // Where a hut and a supermarket overlap, the supermarket wins.
+        const style = styleFor(p);
+        const rank = PRIORITY[p.store] || PRIORITY[p.kind] || 250;
+        return L.marker(latlng, {
+          icon: siteIcon(p),
+          title: p.name + ' (' + style.label + ')',
+          alt: style.label,
+          riseOnHover: true,
+          zIndexOffset: rank
         });
       },
       onEachFeature: (f, layer) => {
@@ -585,11 +953,8 @@ fetch('data/overview.geojson')
       ? L.latLng(last[last.length - 1][1], last[last.length - 1][0])
       : null;
 
-    const endMarker = (colour) => L.circleMarker([0, 0], {
-      radius: 7, color: colour, weight: 3, fillOpacity: 1, fillColor: '#fff'
-    });
-    const startMarker = endMarker('#2f6b4f');
-    const finishMarker = endMarker('#d4571f');
+    const startMarker = L.marker([0, 0], { icon: endIcon('flag', '#2f6b4f'), zIndexOffset: 1000 });
+    const finishMarker = L.marker([0, 0], { icon: endIcon('finish', '#1c1e21'), zIndexOffset: 1000 });
 
     const syncEnds = () => {
       if (!capeReinga || !bluff) return;
@@ -614,12 +979,18 @@ fetch('data/overview.geojson')
     // the smear hides the route it is meant to annotate. They appear once the
     // view is tight enough to tell them apart.
     const SITE_ZOOM = 7;
+    const NEAR_ZOOM = 10;
+    const legend = new LegendControl();
     const syncSites = () => {
-      const show = map.getZoom() >= SITE_ZOOM;
+      const zoom = map.getZoom();
+      const show = zoom >= SITE_ZOOM;
       for (const layer of [links, sites]) {
         if (show && !map.hasLayer(layer)) layer.addTo(map);
         else if (!show && map.hasLayer(layer)) map.removeLayer(layer);
       }
+      if (show && !legend._map) legend.addTo(map);
+      else if (!show && legend._map) legend.remove();
+      map.getContainer().classList.toggle('zoom-far', zoom < NEAR_ZOOM);
       hint.style.display = show ? 'none' : '';
     };
     map.on('zoomend', syncSites);

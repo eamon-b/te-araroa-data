@@ -1999,6 +1999,13 @@ function writeDocsOverview(
           km: round(site.km, 1),
           section: site.section,
           offTrailKm: round(site.offTrailMeters / 1000, 1),
+          // What the page needs to pick an icon and say what a place is for:
+          // a town with a supermarket and a station that only holds your box
+          // are both "resupply" by type, and must not look alike on the map.
+          ...(site.access?.store ? { store: site.access.store } : {}),
+          ...(site.access?.acceptsBoxes ? { acceptsBoxes: true } : {}),
+          ...(site.source === "Resupply" ? { notes: site.description } : {}),
+          ...(site.bunks !== null ? { bunks: site.bunks } : {}),
         },
         geometry: {
           type: "Point" as const,
@@ -2023,6 +2030,7 @@ function writeDocsOverview(
                   offTrailKm: round(site.offTrailMeters / 1000, 1),
                   forName: site.name,
                   forKind: site.type,
+                  ...(site.access?.store ? { forStore: site.access.store } : {}),
                 },
                 geometry: {
                   type: "Point" as const,
