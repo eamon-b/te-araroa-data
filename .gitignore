@@ -10,3 +10,6 @@ data/source/*.gpx
 
 # Worktrees created by tooling. Never part of the published data.
 .claude/worktrees/
+
+# Local secrets (LINZ_API_KEY for docs/linz.js)
+.env

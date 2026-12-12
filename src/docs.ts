@@ -412,8 +412,13 @@ function projectPage(meta: Meta): Record<string, string> {
 `,
 
     mapnote: `
-  Simplified for the web to ${n(overview.properties.routePoints)} points. Huts and campsites in green, resupply
-  in orange, and the ringed markers are where this direction starts and finishes.
+  Simplified for the web to ${n(overview.properties.routePoints)} points. Zoom in and each site is drawn
+  as what it is - a hut, a tent, a trolley for a full resupply, a basket for a
+  small store - with a purple parcel badge where it holds resupply boxes; the
+  key in the corner names them all. Closer in still, the map switches to a
+  topographic style with contours, and the button under the zoom controls
+  makes it full screen. The flag and the chequered marker are where this
+  direction starts and finishes.
   The ${count(meta.routeGaps.length)} dashed links along the route are the places the walking route
   stops and starts again; click one to see what crosses it. The
   ${n(overview.properties.accessPoints)} small ringed markers on the route are turnoffs — where you leave
@@ -491,6 +496,48 @@ export function writeDocs(): void {
     const { changed } = applyRegions(path, regions);
     console.log(`  ${changed ? "updated" : "unchanged"} ${path}`);
   }
+
+  writeLinzKey();
+}
+
+/**
+ * docs/linz.js - the LINZ Basemaps key the project page's map draws NZ Topo50
+ * with.
+ *
+ * A Basemaps key is made to be used from a browser, so it ends up in the
+ * served page either way; what this keeps out of the source is a key typed by
+ * hand. It is read from LINZ_API_KEY, in the environment or in .env, and the
+ * file is only ever written when a key is there: CI and the weekly refresh
+ * have no key, and must leave the committed file alone rather than blank it.
+ * Without the file the page falls back to OpenTopoMap.
+ */
+function writeLinzKey(): void {
+  try {
+    process.loadEnvFile(join(root, ".env"));
+  } catch {
+    // No .env is the normal case outside a maintainer's machine.
+  }
+  const key = process.env.LINZ_API_KEY?.trim();
+  if (!key) {
+    console.log("  no LINZ_API_KEY - docs/linz.js left as it is");
+    return;
+  }
+  if (!/^[\w-]+$/.test(key)) {
+    throw new Error("LINZ_API_KEY has characters a Basemaps key never has");
+  }
+  const path = join(root, "docs", "linz.js");
+  const body =
+    "// Written by src/docs.ts from LINZ_API_KEY. A LINZ Basemaps key, which is\n" +
+    "// meant to be used from the browser: https://basemaps.linz.govt.nz/\n" +
+    `window.LINZ_API_KEY = ${JSON.stringify(key)};\n`;
+  let current = "";
+  try {
+    current = readFileSync(path, "utf8");
+  } catch {
+    // First write.
+  }
+  if (current !== body) writeFileSync(path, body);
+  console.log(`  ${current === body ? "unchanged" : "updated"} docs/linz.js`);
 }
 
 // Run directly as `npm run docs`; build.ts imports writeDocs and calls it at
