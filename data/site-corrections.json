@@ -100,16 +100,16 @@
     {
       "globalId": "{97E3DEB4-2DD9-4EA3-A84F-7E5E11E30914}",
       "trustName": "Mangatepopo Hut",
-      "note": "Access: the Mangatepopo Track from here to Whakapapa Village has been closed indefinitely since the November 2025 fire (Te Araroa alert 254; DOC, 18 May 2026), and Mangatepopo Road is open only to approved shuttle operators.",
-      "reason": "The Mangatepopo Track has been closed since the Tongariro National Park fire of November 2025; the KMZ does not say so.",
-      "source": "https://thetrailapp-members-api.azurewebsites.net/api/alerts/254 (Te Araroa trail alert 254, shown at https://www.teararoa.org.nz/trail-alerts/) ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-hut-updated-route-for-tongariro-northern-circuit-walkers/"
+      "note": "Access: Te Araroa says Mangatepopo Road is open only to approved tour and shuttle operators for the time being, and that DOC asks walkers to use a shuttle rather than walk down the road (alert 254, 24 December 2026).",
+      "reason": "The trust's trail alert reports the restriction on Mangatepopo Road; the KMZ does not. The Mangatepopo Track to Whakapapa Village, closed after the November 2025 fire, reopened on 18 December 2026, so the note no longer mentions it.",
+      "source": "https://thetrailapp-members-api.azurewebsites.net/api/alerts/254 (Te Araroa trail alert 254, shown at https://www.teararoa.org.nz/trail-alerts/) ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-oturere-hut-celebrates-tongariro-national-park-landscape-and-heritage/"
     },
     {
       "globalId": "{26685844-7D75-4CCB-9249-DC76D4FED9DC}",
       "trustName": "Mangatepopo Campsite",
-      "note": "Access: the Mangatepopo Track from here to Whakapapa Village has been closed indefinitely since the November 2025 fire (Te Araroa alert 254; DOC, 18 May 2026), and Mangatepopo Road is open only to approved shuttle operators.",
-      "reason": "The Mangatepopo Track has been closed since the Tongariro National Park fire of November 2025; the KMZ does not say so.",
-      "source": "https://thetrailapp-members-api.azurewebsites.net/api/alerts/254 (Te Araroa trail alert 254, shown at https://www.teararoa.org.nz/trail-alerts/) ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-hut-updated-route-for-tongariro-northern-circuit-walkers/"
+      "note": "Access: Te Araroa says Mangatepopo Road is open only to approved tour and shuttle operators for the time being, and that DOC asks walkers to use a shuttle rather than walk down the road (alert 254, 24 December 2026).",
+      "reason": "The trust's trail alert reports the restriction on Mangatepopo Road; the KMZ does not. The Mangatepopo Track to Whakapapa Village, closed after the November 2025 fire, reopened on 18 December 2026, so the note no longer mentions it.",
+      "source": "https://thetrailapp-members-api.azurewebsites.net/api/alerts/254 (Te Araroa trail alert 254, shown at https://www.teararoa.org.nz/trail-alerts/) ; https://www.doc.govt.nz/news/media-releases/2026-media-releases/new-oturere-hut-celebrates-tongariro-national-park-landscape-and-heritage/"
     },
     {
       "globalId": "{CA13B90B-5FA0-4DD6-A636-59B46838AE6D}",

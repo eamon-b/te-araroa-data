@@ -872,14 +872,14 @@
     <ele>1700</ele>
     <name>Mangatepopo Hut turnoff</name>
     <cmt>Tongariro Alpine Crossing</cmt>
-    <desc>km 1143.8 | Leave the trail here for Mangatepopo Hut (hut), 5.4 km off trail. | Access: the Mangatepopo Track from here to Whakapapa Village has been closed indefinitely since the November 2025 fire (Te Araroa alert 254; DOC, 18 May 2026), and Mangatepopo Road is open only to approved shuttle operators. | Category: Great Walk | Facilities: Cooking, Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1143.8 | Leave the trail here for Mangatepopo Hut (hut), 5.4 km off trail. | Access: Te Araroa says Mangatepopo Road is open only to approved tour and shuttle operators for the time being, and that DOC asks walkers to use a shuttle rather than walk down the road (alert 254, 24 December 2026). | Category: Great Walk | Facilities: Cooking, Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
     <type>hut-access</type>
   </wpt>
   <wpt lat="-39.144585" lon="175.596732">
     <ele>1700</ele>
     <name>Mangatepopo Hut</name>
     <cmt>Tongariro Alpine Crossing</cmt>
-    <desc>km 1143.8 | Access: the Mangatepopo Track from here to Whakapapa Village has been closed indefinitely since the November 2025 fire (Te Araroa alert 254; DOC, 18 May 2026), and Mangatepopo Road is open only to approved shuttle operators. | Category: Great Walk | Facilities: Cooking, Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1143.8 | Access: Te Araroa says Mangatepopo Road is open only to approved tour and shuttle operators for the time being, and that DOC asks walkers to use a shuttle rather than walk down the road (alert 254, 24 December 2026). | Category: Great Walk | Facilities: Cooking, Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 20 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
     <link href="https://www.doc.govt.nz/link/3aad802a585e496ba8fdd614ddf1b377.aspx" />
     <type>hut</type>
   </wpt>
@@ -887,14 +887,14 @@
     <ele>1700</ele>
     <name>Mangatepopo Campsite turnoff</name>
     <cmt>Tongariro Alpine Crossing</cmt>
-    <desc>km 1143.8 | Leave the trail here for Mangatepopo Campsite (campsite), 5.4 km off trail. | Access: the Mangatepopo Track from here to Whakapapa Village has been closed indefinitely since the November 2025 fire (Te Araroa alert 254; DOC, 18 May 2026), and Mangatepopo Road is open only to approved shuttle operators. | Category: Great Walk | Facilities: Water from tap - not treated, boil before use, Toilets - non-flush, Toilets, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1143.8 | Leave the trail here for Mangatepopo Campsite (campsite), 5.4 km off trail. | Access: Te Araroa says Mangatepopo Road is open only to approved tour and shuttle operators for the time being, and that DOC asks walkers to use a shuttle rather than walk down the road (alert 254, 24 December 2026). | Category: Great Walk | Facilities: Water from tap - not treated, boil before use, Toilets - non-flush, Toilets, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
     <type>campsite-access</type>
   </wpt>
   <wpt lat="-39.144763" lon="175.596403">
     <ele>1700</ele>
     <name>Mangatepopo Campsite</name>
     <cmt>Tongariro Alpine Crossing</cmt>
-    <desc>km 1143.8 | Access: the Mangatepopo Track from here to Whakapapa Village has been closed indefinitely since the November 2025 fire (Te Araroa alert 254; DOC, 18 May 2026), and Mangatepopo Road is open only to approved shuttle operators. | Category: Great Walk | Facilities: Water from tap - not treated, boil before use, Toilets - non-flush, Toilets, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
+    <desc>km 1143.8 | Access: Te Araroa says Mangatepopo Road is open only to approved tour and shuttle operators for the time being, and that DOC asks walkers to use a shuttle rather than walk down the road (alert 254, 24 December 2026). | Category: Great Walk | Facilities: Water from tap - not treated, boil before use, Toilets - non-flush, Toilets, Water supply | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | More Info: Camping next to hut included in The Trail Pass (Bookings Required) | Place: Tongariro National Park | Region: Central North Island</desc>
     <link href="https://www.doc.govt.nz/link/164b5dfa7a064b49a369bb556a6de369.aspx" />
     <type>campsite</type>
   </wpt>
