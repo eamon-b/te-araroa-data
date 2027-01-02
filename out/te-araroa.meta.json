@@ -40,7 +40,7 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-02T00:50:07.656Z",
+  "generatedAt": "2027-01-02T01:00:27.260Z",
   "source": {
     "fetchedAt": "2026-09-08",
     "files": [
@@ -4551,9 +4551,9 @@
         "replaced": {},
         "removed": [],
         "moved": {},
-        "note": "As of 2 January 2027, DOC says a slip has closed Ōtaki Gorge Road, cutting access to Ōtaki Forks and the surrounding tracks, and does not expect the road to reopen until later in January 2027; its Ōtaki Forks page has the current notice (DOC alert last reviewed 21 December 2026).",
-        "reason": "DOC's alert for the lodge and for Ōtaki Forks reports the road closure; the KMZ does not. Temporary: recheck it when the road reopens.",
-        "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/otaki-forks-area/"
+        "note": "As of 2 January 2027, a slip has closed Ōtaki Gorge Road, the road out from Ōtaki Forks. The council says people must not enter the closed area by vehicle, bike or on foot, and has not given a new reopening date (Te Araroa Trust alert, 22 December 2026 update). DOC does not expect the road to reopen until later in January 2027 (alert last reviewed 21 December 2026). Check both for the current notice.",
+        "reason": "A slip has closed the road: the trust's trail alert 323 quotes the council's ban on entry, and DOC's alert for the lodge and for Ōtaki Forks reports the closure; the KMZ does neither. Temporary: recheck it, and the short notice on Levin and Waikanae in data/resupply.json, when the road reopens.",
+        "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/otaki-forks-area/ ; https://www.teararoa.org.nz/trail-alerts/"
       }
     },
     {
@@ -4601,9 +4601,9 @@
         },
         "removed": [],
         "moved": {},
-        "note": "As of 2 January 2027, DOC says a slip has closed Ōtaki Gorge Road, cutting access to Ōtaki Forks and the surrounding tracks, and does not expect the road to reopen until later in January 2027; its Ōtaki Forks page has the current notice (DOC alert last reviewed 21 December 2026). DOC also lists Blackgate campsite, in the same area, as permanently closed.",
-        "reason": "The trust's link is cut off mid-path and leads to DOC's 'Page not found'. The name is right: DOC's own page is titled Boielles Campsite. DOC's alert for Ōtaki Forks reports the road closure, and its Ōtaki Forks page says Blackgate is permanently closed; the KMZ says neither. Blackgate is not in the trust's records, so the note is on the nearest campsite that is. The road closure is temporary: recheck it when the road reopens.",
-        "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/things-to-do/campsites/boielles-campsite/ ; https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/otaki-forks-area/ ; https://www.doc.govt.nz/parks-and-recreation/permanently-closed-facilities/"
+        "note": "As of 2 January 2027, a slip has closed Ōtaki Gorge Road, the road out from Ōtaki Forks. The council says people must not enter the closed area by vehicle, bike or on foot, and has not given a new reopening date (Te Araroa Trust alert, 22 December 2026 update). DOC does not expect the road to reopen until later in January 2027 (alert last reviewed 21 December 2026). Check both for the current notice. DOC says Boielles Campsite is for winter camping only, from May to October. DOC's page for School House Flat, the summer campsite here, carries the same road closure alert, and the Te Araroa Trust's trail notes (20 November 2026) say that campsite is closed until further notice. DOC lists Blackgate campsite, in the same area, as permanently closed.",
+        "reason": "The trust's link is cut off mid-path and leads to DOC's 'Page not found'. The name is right: DOC's own page is titled Boielles Campsite. The note gives the road closure as on Parawai Lodge, and what DOC and the trust say about camping at Ōtaki Forks; the KMZ has none of it. Blackgate and School House Flat are not in the trust's records, so they are covered here. The road closure is temporary: recheck the note when the road reopens.",
+        "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/things-to-do/campsites/boielles-campsite/ ; https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/otaki-forks-area/ ; https://www.teararoa.org.nz/trail-alerts/ ; https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/things-to-do/campsites/otaki-forks-campsite/ ; https://www.doc.govt.nz/parks-and-recreation/permanently-closed-facilities/ ; https://www.teararoa.org.nz/notes-and-maps/"
       }
     },
     {
@@ -8433,7 +8433,7 @@
         "replaced": {},
         "removed": [],
         "moved": {},
-        "note": "As of 2 January 2027, DOC says aerial spraying of wilding conifers may take place from 6 January 2027, on the first suitable fine day, over an area that takes in this campsite and most of the Pylon Track. DOC asks people to avoid the treatment area during spraying and for 48 hours afterwards; its Pylon Track page has the map and the current notice (DOC alert last reviewed 21 December 2026).",
+        "note": "As of 2 January 2027: aerial spraying of wilding conifers may take place from 6 January 2027, on the first suitable fine day, over an area that takes in this campsite and most of the Pylon Track. DOC asks people to avoid the treatment area during spraying and for 48 hours afterwards. See DOC's Pylon Track page for the map and current notice (alert last reviewed 21 December 2026).",
         "reason": "DOC's alert for the Pylon Track announces the spraying; the KMZ does not. The campsite is inside the control area on DOC's map. Temporary: remove it, and the same notice on Lake Tekapo and Twizel in data/resupply.json, when DOC takes its alert down.",
         "source": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/twizel-area/things-to-do/pylon-track/ ; https://www.doc.govt.nz/contentassets/6992e9612a0145deb47f32a9313493ba/irishman-wolds-conservation-area-reduced.pdf"
       }
