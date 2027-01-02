@@ -640,7 +640,7 @@
     <ele>465</ele>
     <name>Twizel turnoff</name>
     <cmt>Tekapo to Lake Ōhau</cmt>
-    <desc>km 576.6 (TA 2496.6) | Leave the trail here for Twizel (town), 0.5 km off trail. | Two Four Squares, Southern Alps Outdoors for gas. High Country Lodge holds parcels. Accepts resupply boxes.</desc>
+    <desc>km 576.6 (TA 2496.6) | Leave the trail here for Twizel (town), 0.5 km off trail. | As of 2 January 2027, DOC says aerial spraying of wilding conifers may take place from 6 January 2027, on the first suitable fine day, over most of the Pylon Track, which Te Araroa follows between Lake Tekapo and Twizel. DOC asks people to avoid the treatment area during spraying and for 48 hours afterwards; its Pylon Track page has the map and the current notice (DOC alert last reviewed 21 December 2026). | Two Four Squares, Southern Alps Outdoors for gas. High Country Lodge holds parcels. Accepts resupply boxes.</desc>
     <type>town-access</type>
     <extensions>
       <tn:offTrailKm>0.5</tn:offTrailKm>
@@ -652,7 +652,7 @@
     <ele>465</ele>
     <name>Twizel</name>
     <cmt>Tekapo to Lake Ōhau</cmt>
-    <desc>km 576.6 (TA 2496.6) | Two Four Squares, Southern Alps Outdoors for gas. High Country Lodge holds parcels. Accepts resupply boxes.</desc>
+    <desc>km 576.6 (TA 2496.6) | As of 2 January 2027, DOC says aerial spraying of wilding conifers may take place from 6 January 2027, on the first suitable fine day, over most of the Pylon Track, which Te Araroa follows between Lake Tekapo and Twizel. DOC asks people to avoid the treatment area during spraying and for 48 hours afterwards; its Pylon Track page has the map and the current notice (DOC alert last reviewed 21 December 2026). | Two Four Squares, Southern Alps Outdoors for gas. High Country Lodge holds parcels. Accepts resupply boxes.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.5</tn:offTrailKm>
@@ -671,7 +671,7 @@
     <ele>602</ele>
     <name>Pylon Campsite</name>
     <cmt>Tekapo to Lake Ōhau</cmt>
-    <desc>km 598.8 (TA 2474.4) | </desc>
+    <desc>km 598.8 (TA 2474.4) | As of 2 January 2027, DOC says aerial spraying of wilding conifers may take place from 6 January 2027, on the first suitable fine day, over an area that takes in this campsite and most of the Pylon Track. DOC asks people to avoid the treatment area during spraying and for 48 hours afterwards; its Pylon Track page has the map and the current notice (DOC alert last reviewed 21 December 2026).</desc>
     <type>campsite</type>
   </wpt>
   <wpt lat="-44.004646" lon="170.475451">
@@ -693,7 +693,7 @@
     <ele>721.5</ele>
     <name>Lake Tekapo</name>
     <cmt>Two Thumb Track</cmt>
-    <desc>km 631.1 (TA 2442.1) | Large Four Square, cafes. BeSpoke Bike Tours (8 Simpson Lane) holds bounce boxes. Accepts resupply boxes.</desc>
+    <desc>km 631.1 (TA 2442.1) | As of 2 January 2027, DOC says aerial spraying of wilding conifers may take place from 6 January 2027, on the first suitable fine day, over most of the Pylon Track, which Te Araroa follows between Lake Tekapo and Twizel. DOC asks people to avoid the treatment area during spraying and for 48 hours afterwards; its Pylon Track page has the map and the current notice (DOC alert last reviewed 21 December 2026). | Large Four Square, cafes. BeSpoke Bike Tours (8 Simpson Lane) holds bounce boxes. Accepts resupply boxes.</desc>
     <type>town</type>
     <extensions>
       <tn:offTrailKm>0.0</tn:offTrailKm>
@@ -1684,7 +1684,7 @@
     <ele>100</ele>
     <name>Boielles Campsite</name>
     <cmt>Tararua Ranges</cmt>
-    <desc>km 1452.9 (TA 1620.3) | Category: Standard | Facilities: 15 non powered sites, Toilets (flush), water, cooking shelter | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Tararua Forest Park | Region: Wellington</desc>
+    <desc>km 1452.9 (TA 1620.3) | As of 2 January 2027, DOC says a slip has closed Ōtaki Gorge Road, cutting access to Ōtaki Forks and the surrounding tracks, and does not expect the road to reopen until later in January 2027; its Ōtaki Forks page has the current notice (DOC alert last reviewed 21 December 2026). DOC also lists Blackgate campsite, in the same area, as permanently closed. | Category: Standard | Facilities: 15 non powered sites, Toilets (flush), water, cooking shelter | Bookable: Yes | Booking Required: Yes | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Tararua Forest Park | Region: Wellington</desc>
     <link href="https://www.doc.govt.nz/parks-and-recreation/places-to-go/wellington-kapiti/places/tararua-forest-park/things-to-do/campsites/boielles-campsite/" />
     <type>campsite</type>
   </wpt>
@@ -1692,7 +1692,7 @@
     <ele>115.7</ele>
     <name>Parawai Lodge</name>
     <cmt>Tararua Ranges</cmt>
-    <desc>km 1453.1 (TA 1620.1) | Category: Standard | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: No | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Ōtaki Forks area | Region: Wellington/Kapiti</desc>
+    <desc>km 1453.1 (TA 1620.1) | As of 2 January 2027, DOC says a slip has closed Ōtaki Gorge Road, cutting access to Ōtaki Forks and the surrounding tracks, and does not expect the road to reopen until later in January 2027; its Ōtaki Forks page has the current notice (DOC alert last reviewed 21 December 2026). | Category: Standard | Facilities: Heating, Mattresses, Toilets - non-flush, Water from tap - not treated, boil before use, Water supply | Bookable: No | Booking Required: No | Trail Pass: Yes | Trail Pass discount (%): 100 | Place: Ōtaki Forks area | Region: Wellington/Kapiti</desc>
     <link href="https://www.doc.govt.nz/link/d64d2e60b61f42fcad82f349ce48e9d0.aspx" />
     <type>hut</type>
   </wpt>
